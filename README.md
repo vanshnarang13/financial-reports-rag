@@ -229,7 +229,7 @@ The table below lists the metadata each chunk carries (on the row or through its
 
 ### 3.6 Retrieval: router, then hybrid search, then parent expansion
 1. **Query router.** One structured-output LLM call (`backend/app/rag/router.py`) does several jobs:
-   - rewrites follow-ups into a standalone question (conversation memory, last 6 turns);
+   - rewrites follow-ups into a standalone question (conversation memory, from the last 6 messages);
    - classifies intent: financial / metadata / chitchat / out of scope;
    - extracts filters (company, fiscal years, file, statement type, scope), validated against the document catalogue;
    - **splits comparisons** into one sub-query per period or company.
@@ -276,9 +276,9 @@ The output guard caught a real hallucination during development: "16,598 MW" (a 
 Guardrails AI telemetry is disabled. By default it exports traces to an external endpoint. A fresh `Guard` is built per request, so user text never builds up in memory.
 
 ### 3.9 Conversation memory
-- `useChat` sends the chat history with each request.
-- The router reads the last 6 turns to rewrite follow-ups into standalone questions.
-- The generator sees recent turns so the conversation reads naturally.
+- The browser sends the last 20 messages of the chat with each request, so long chats keep working.
+- The router reads the last 6 messages (about 3 questions and answers) to rewrite follow-ups into standalone questions.
+- The answer model sees the 4 messages before the question, so the conversation reads naturally.
 - Facts always come from the retrieved sources.
 
 The server stores no conversations. "New chat" or a page refresh starts fresh.

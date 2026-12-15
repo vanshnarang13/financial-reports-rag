@@ -533,3 +533,9 @@ cd web && npm install && npm run dev   # http://localhost:3000, NEXT_PUBLIC_API_
 - Sample answers taken from the live API on 2026-12-16: AGEL FY24 net income ₹1,260 crore (agel_FY24 p.417); Q4 FY25 scanned balance sheet total liabilities ₹88,825 crore (agel_Q4-FY25 p.22, OCR); operating cash flow FY23 vs FY24 ₹7,265 to ₹7,713 crore (agel_FY23 p.410, agel_FY24 p.420); waree_FY24.pdf is about Waaree Energies (p.1). The four literal questions were refused.
 - First live call after idle took 56 s (Render free-tier cold start), so the README warns about it.
 - Written in plain wording, without em dashes, arrows or heavy bold, at the user's request.
+
+### Fix: long chats were rejected after 20 questions
+- **Bug:** the API rejected any request with more than 40 messages (`400 Invalid request body`), so a chat stopped working after 20 questions.
+- **Fix:** the server keeps the last 40 messages before validation (`backend/app/main.py`, `MAX_MESSAGES`), and the UI sends only the last 20 (`web/components/Chat.tsx`, `prepareSendMessagesRequest`). The models only use the last 6 (router) and 4 (answer) messages, so memory is unchanged.
+- **Docs:** README said the router reads "the last 6 turns". It reads the last 6 messages (about 3 questions and answers). Corrected.
+- **Verified:** a 61-message request now returns 200; guard tests 8/8; `tsc` and `eslint` clean.

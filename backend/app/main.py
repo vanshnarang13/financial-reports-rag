@@ -47,6 +47,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name
 log = logging.getLogger("api")
 
 MAX_QUESTION_CHARS = 2000
+MAX_MESSAGES = 40  # most recent messages kept from a request
 SCOPE = "Adani Green Energy (FY18–FY25 annual reports and the Q4 FY25 results), ReNew Energy Global (FY22–FY24) and Waaree Energies (FY23–FY24)"
 FIXED = {
     "chitchat": f"Hi! I answer questions about the indexed financial reports: {SCOPE}. Ask about revenue, profit, cash flow, balance-sheet items, operations or strategy, and I'll answer with page-level citations.",
@@ -91,7 +92,7 @@ class UIMessage(BaseModel):
 
 class ChatBody(BaseModel):
     model_config = ConfigDict(extra="allow")
-    messages: list[UIMessage] = Field(min_length=1, max_length=40)
+    messages: list[UIMessage] = Field(min_length=1, max_length=MAX_MESSAGES)
 
 
 def text_of(m: UIMessage) -> str:
@@ -116,7 +117,12 @@ async def health() -> dict[str, str]:
 async def chat(req: Request):
     # 1 — validation
     try:
-        body = ChatBody.model_validate(await req.json())
+        raw = await req.json()
+        # Long chats: keep only the most recent messages instead of rejecting the
+        # request. The models only ever see the last few turns anyway.
+        if isinstance(raw, dict) and isinstance(raw.get("messages"), list):
+            raw["messages"] = raw["messages"][-MAX_MESSAGES:]
+        body = ChatBody.model_validate(raw)
     except (ValidationError, ValueError):
         return JSONResponse({"error": "Invalid request body."}, status_code=400)
     history = [

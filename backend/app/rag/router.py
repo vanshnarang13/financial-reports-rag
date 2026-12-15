@@ -47,7 +47,7 @@ Never invent companies or years that are not in the list; use null instead."""
 
 
 def transcript(history: list[dict[str, str]]) -> str:
-    """The chat history as a compact transcript for the router (last 6 turns)."""
+    """The chat history as a compact transcript for the router (last 6 messages)."""
     return "\n".join(f"{m['role'].upper()}: {m['text'][:1500]}" for m in history[-6:])
 
 

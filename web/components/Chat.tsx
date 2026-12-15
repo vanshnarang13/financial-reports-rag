@@ -30,6 +30,7 @@ function friendlyError(e: Error): string {
 }
 
 /** Python (FastAPI) backend. Set at build time; locally http://localhost:8000. */
+const MAX_HISTORY = 20; // messages sent per request
 const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");
 
 export function Chat() {
@@ -37,7 +38,14 @@ export function Chat() {
   const [stage, setStage] = useState<string | null>(null);
   const bottomRef = useRef<HTMLDivElement>(null);
   const { messages, sendMessage, status, stop, error, clearError, setMessages } = useChat<ChatUIMessage>({
-    transport: new DefaultChatTransport({ api: `${API_URL}/api/chat` }),
+    transport: new DefaultChatTransport({
+      api: `${API_URL}/api/chat`,
+      // Send only recent messages: the backend uses the last few turns for memory,
+      // so long chats keep working and requests stay small.
+      prepareSendMessagesRequest: ({ id, messages, body }) => ({
+        body: { ...body, id, messages: messages.slice(-MAX_HISTORY) },
+      }),
+    }),
     onData: (part) => {
       if (part.type === "data-status") setStage(part.data.stage);
     },
