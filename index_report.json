@@ -1,0 +1,235 @@
+[
+  {
+    "file": "agel_FY18.pdf",
+    "document_id": "03856307-709e-4ff9-82f9-c8772bde6922",
+    "parents": 400,
+    "chunks": 810,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 354,
+      "image_description": 11,
+      "table_rows": 272,
+      "table_description": 172
+    },
+    "gpt_table_descriptions": 65,
+    "facts_dropped": 70,
+    "seconds": 53.3
+  },
+  {
+    "file": "agel_FY19.pdf",
+    "document_id": "d0374672-1921-4f8e-8948-9f0b3b9f95ef",
+    "parents": 582,
+    "chunks": 1126,
+    "child_types": {
+      "doc_summary": 1,
+      "image_description": 23,
+      "text": 528,
+      "table_rows": 350,
+      "table_description": 223,
+      "image_ocr": 1
+    },
+    "gpt_table_descriptions": 75,
+    "facts_dropped": 144,
+    "seconds": 69.3
+  },
+  {
+    "file": "agel_FY20.pdf",
+    "document_id": "c131a1b1-3dc7-4c11-ae39-28af5316f9b6",
+    "parents": 653,
+    "chunks": 1301,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 629,
+      "image_description": 23,
+      "table_rows": 406,
+      "table_description": 238,
+      "image_ocr": 4
+    },
+    "gpt_table_descriptions": 88,
+    "facts_dropped": 158,
+    "seconds": 86.0
+  },
+  {
+    "file": "agel_FY21.pdf",
+    "document_id": "24e89def-15f2-4292-b955-b5ddfa6078c6",
+    "parents": 590,
+    "chunks": 1329,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 750,
+      "image_description": 6,
+      "table_rows": 326,
+      "table_description": 245,
+      "image_ocr": 1
+    },
+    "gpt_table_descriptions": 65,
+    "facts_dropped": 70,
+    "seconds": 66.2
+  },
+  {
+    "file": "agel_FY22.pdf",
+    "document_id": "71729b13-355d-457a-a26c-612b5be18af4",
+    "parents": 718,
+    "chunks": 1716,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 848,
+      "image_description": 4,
+      "table_rows": 507,
+      "table_description": 356
+    },
+    "gpt_table_descriptions": 94,
+    "facts_dropped": 78,
+    "seconds": 87.7
+  },
+  {
+    "file": "agel_FY23.pdf",
+    "document_id": "5f1371ec-2f3b-4e28-a53f-3069b3e66b43",
+    "parents": 846,
+    "chunks": 2014,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 962,
+      "image_description": 5,
+      "table_rows": 609,
+      "table_description": 436,
+      "image_ocr": 1
+    },
+    "gpt_table_descriptions": 145,
+    "facts_dropped": 158,
+    "seconds": 123.5
+  },
+  {
+    "file": "agel_FY24.pdf",
+    "document_id": "a6614a40-e9f4-4dd7-b536-ca35c174581d",
+    "parents": 1240,
+    "chunks": 2157,
+    "child_types": {
+      "doc_summary": 1,
+      "image_description": 55,
+      "text": 1226,
+      "table_rows": 512,
+      "table_description": 359,
+      "image_ocr": 4
+    },
+    "gpt_table_descriptions": 128,
+    "facts_dropped": 106,
+    "seconds": 138.1
+  },
+  {
+    "file": "agel_FY25.pdf",
+    "document_id": "7cba8350-afe0-4180-a385-5b59b2e23fc7",
+    "parents": 1218,
+    "chunks": 2382,
+    "child_types": {
+      "doc_summary": 1,
+      "image_description": 21,
+      "text": 1384,
+      "table_rows": 565,
+      "table_description": 397,
+      "image_ocr": 14
+    },
+    "gpt_table_descriptions": 122,
+    "facts_dropped": 129,
+    "seconds": 156.8
+  },
+  {
+    "file": "agel_Q4-FY25.pdf",
+    "document_id": "ee2332d1-fa0f-48bc-bc90-a76b9e46ac74",
+    "parents": 87,
+    "chunks": 245,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 144,
+      "table_rows": 62,
+      "table_description": 25,
+      "image_description": 13
+    },
+    "gpt_table_descriptions": 7,
+    "facts_dropped": 0,
+    "seconds": 15.4
+  },
+  {
+    "file": "renew_FY22.pdf",
+    "document_id": "b37846e6-277b-48e7-ad80-940818351114",
+    "parents": 520,
+    "chunks": 1029,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 606,
+      "table_rows": 239,
+      "table_description": 181,
+      "image_description": 1,
+      "image_ocr": 1
+    },
+    "gpt_table_descriptions": 54,
+    "facts_dropped": 16,
+    "seconds": 83.4
+  },
+  {
+    "file": "renew_FY23.pdf",
+    "document_id": "c6d9dfa7-73d7-4100-bea5-cd8b381eeee8",
+    "parents": 556,
+    "chunks": 1115,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 636,
+      "table_rows": 289,
+      "table_description": 187,
+      "image_description": 1,
+      "image_ocr": 1
+    },
+    "gpt_table_descriptions": 62,
+    "facts_dropped": 33,
+    "seconds": 61.9
+  },
+  {
+    "file": "renew_FY24.pdf",
+    "document_id": "3784086d-ee2d-4bba-85a4-6caf0fec8c3a",
+    "parents": 503,
+    "chunks": 1022,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 630,
+      "table_rows": 219,
+      "table_description": 172
+    },
+    "gpt_table_descriptions": 40,
+    "facts_dropped": 13,
+    "seconds": 55.6
+  },
+  {
+    "file": "waree_FY23.pdf",
+    "document_id": "91703dfa-840e-458e-961b-fafa2a26cb0a",
+    "parents": 794,
+    "chunks": 1466,
+    "child_types": {
+      "doc_summary": 1,
+      "text": 628,
+      "image_description": 8,
+      "image_ocr": 2,
+      "table_rows": 470,
+      "table_description": 357
+    },
+    "gpt_table_descriptions": 110,
+    "facts_dropped": 54,
+    "seconds": 97.4
+  },
+  {
+    "file": "waree_FY24.pdf",
+    "document_id": "90d53760-2d5d-48f1-abb3-3a5fbbe78c28",
+    "parents": 949,
+    "chunks": 1571,
+    "child_types": {
+      "doc_summary": 1,
+      "image_description": 57,
+      "text": 704,
+      "image_ocr": 16,
+      "table_rows": 440,
+      "table_description": 353
+    },
+    "gpt_table_descriptions": 103,
+    "facts_dropped": 70,
+    "seconds": 102.1
+  }
+]

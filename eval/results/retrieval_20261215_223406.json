@@ -1,0 +1,1747 @@
+{
+  "run_at": "2026-12-15T22:30:08",
+  "golden": "/Users/vanshnarang/Desktop/avaada/eval/golden.jsonl",
+  "n_answerable": 53,
+  "guardrails": {
+    "passed": 2,
+    "total": 2
+  },
+  "configs": {
+    "raw_query": {
+      "options": {
+        "rerank": false,
+        "_plan": "raw_query"
+      },
+      "overall": {
+        "n": 53,
+        "context_precision": 0.18,
+        "context_recall": 0.498,
+        "hit_rate": 0.679,
+        "mrr": 0.492,
+        "avg_parents": 6.2
+      },
+      "latency_ms": {
+        "mean": 1287,
+        "p95": 2312
+      },
+      "by_stratum": {
+        "curated:comparative_year": {
+          "n": 1,
+          "context_precision": 0.25,
+          "context_recall": 0.333,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "avg_parents": 8
+        },
+        "curated:comparison": {
+          "n": 2,
+          "context_precision": 0.325,
+          "context_recall": 0.7,
+          "hit_rate": 1,
+          "mrr": 0.6,
+          "avg_parents": 6.5
+        },
+        "curated:metadata": {
+          "n": 2,
+          "context_precision": 0.125,
+          "context_recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "avg_parents": 8
+        },
+        "curated:narrative": {
+          "n": 3,
+          "context_precision": 0.125,
+          "context_recall": 0.394,
+          "hit_rate": 0.667,
+          "mrr": 0.667,
+          "avg_parents": 8
+        },
+        "curated:ocr_page": {
+          "n": 1,
+          "context_precision": 1.0,
+          "context_recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "avg_parents": 1
+        },
+        "curated:text_pdf_statement": {
+          "n": 4,
+          "context_precision": 0.323,
+          "context_recall": 0.385,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "avg_parents": 5.8
+        },
+        "group:curated-specific": {
+          "n": 13,
+          "context_precision": 0.294,
+          "context_recall": 0.574,
+          "hit_rate": 0.923,
+          "mrr": 0.862,
+          "avg_parents": 6.5
+        },
+        "group:ragas-specific": {
+          "n": 27,
+          "context_precision": 0.207,
+          "context_recall": 0.665,
+          "hit_rate": 0.852,
+          "mrr": 0.547,
+          "avg_parents": 6.0
+        },
+        "group:ragas-underspecified": {
+          "n": 13,
+          "context_precision": 0.01,
+          "context_recall": 0.077,
+          "hit_rate": 0.077,
+          "mrr": 0.01,
+          "avg_parents": 6.2
+        },
+        "ragas:numeric_table": {
+          "n": 8,
+          "context_precision": 0.109,
+          "context_recall": 0.625,
+          "hit_rate": 0.75,
+          "mrr": 0.5,
+          "avg_parents": 6.2
+        },
+        "ragas:ocr_page": {
+          "n": 2,
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "avg_parents": 4
+        },
+        "ragas:section": {
+          "n": 18,
+          "context_precision": 0.049,
+          "context_recall": 0.389,
+          "hit_rate": 0.389,
+          "mrr": 0.194,
+          "avg_parents": 7.3
+        },
+        "ragas:statement_table": {
+          "n": 12,
+          "context_precision": 0.331,
+          "context_recall": 0.58,
+          "hit_rate": 0.917,
+          "mrr": 0.616,
+          "avg_parents": 4.2
+        }
+      },
+      "misses": [
+        {
+          "id": "ragas-002",
+          "question": "What were the total assets of Adani Green Energy Limited as at 31st March, 2018?",
+          "retrieved": [
+            143,
+            265
+          ],
+          "reference": [
+            658,
+            782
+          ]
+        },
+        {
+          "id": "ragas-014",
+          "question": "What was the balance of computer software intangible assets on 1st April, 2016?",
+          "retrieved": [],
+          "reference": [
+            291
+          ]
+        },
+        {
+          "id": "ragas-017",
+          "question": "How much profit after tax Mundra Solar Energy Limited make in India for FY23?",
+          "retrieved": [
+            3565,
+            3379
+          ],
+          "reference": [
+            3768
+          ]
+        },
+        {
+          "id": "ragas-021",
+          "question": "What role does the Federal Reserve Bank of New York play in the currency translation process for ReNew Energy Global PLC's financial statements?",
+          "retrieved": [],
+          "reference": [
+            7457,
+            7459,
+            7461,
+            7473,
+            7475,
+            7599
+          ]
+        },
+        {
+          "id": "ragas-022",
+          "question": "Wher is Adani Green Energy Limited regstered near Mithakhali Six Roads?",
+          "retrieved": [
+            409,
+            108,
+            1160,
+            1644,
+            521,
+            5505,
+            2082,
+            3161
+          ],
+          "reference": [
+            991
+          ]
+        },
+        {
+          "id": "ragas-024",
+          "question": "Could you explain the role of JSA in ensuring workplace safety at Adani Green Energy Limited and how it integrates with other safety guidelines?",
+          "retrieved": [
+            3319,
+            5605,
+            5604,
+            2608,
+            4402,
+            5607,
+            4043,
+            5263
+          ],
+          "reference": [
+            3068
+          ]
+        },
+        {
+          "id": "ragas-026",
+          "question": "What significant decision did the Board of Directors make on April 28, 2025?",
+          "retrieved": [
+            6231,
+            5453,
+            6230,
+            5451,
+            5362,
+            5361,
+            6229,
+            5354
+          ],
+          "reference": [
+            6266
+          ]
+        },
+        {
+          "id": "ragas-027",
+          "question": "What role does Ms. Rasila Chimanlal Doshi play in relation to Waaree Energies Limited's borrowings?",
+          "retrieved": [
+            8623,
+            9256,
+            8619,
+            9250,
+            8324,
+            9569,
+            9575,
+            8330
+          ],
+          "reference": [
+            9574
+          ]
+        },
+        {
+          "id": "ragas-030",
+          "question": "Which 11 Indian states does Adani Green Energy Limited operate in through its renewable energy projects?",
+          "retrieved": [
+            2076,
+            4647,
+            2082,
+            86,
+            2373,
+            2514,
+            1013,
+            515
+          ],
+          "reference": [
+            1916
+          ]
+        },
+        {
+          "id": "ragas-031",
+          "question": "wat happend to 300 MW solar project?",
+          "retrieved": [
+            8005,
+            8004,
+            429,
+            2386,
+            2512,
+            7452,
+            8751,
+            430
+          ],
+          "reference": [
+            6392
+          ]
+        },
+        {
+          "id": "ragas-033",
+          "question": "What does the term ₹ million represent in Waaree Energies Limited's FY23 financial statements, and how is cash and cash equivalent defined in this context?",
+          "retrieved": [
+            8501,
+            8134,
+            8411,
+            8412,
+            8224,
+            8133,
+            8414,
+            8503
+          ],
+          "reference": [
+            8449
+          ]
+        },
+        {
+          "id": "ragas-034",
+          "question": "What does the term ₹ crore meen in the context of Adani Green Energy Limited's FY22 financial report?",
+          "retrieved": [
+            2914,
+            2915,
+            2760,
+            2692
+          ],
+          "reference": [
+            2314,
+            2375,
+            2400,
+            2404,
+            2515,
+            3084,
+            3215,
+            3975,
+            5205
+          ]
+        },
+        {
+          "id": "ragas-037",
+          "question": "How Adani Green Energy Limited talks about internal financial controls and their limitations in standalone financial statements?",
+          "retrieved": [
+            3537,
+            1457,
+            6006,
+            2764,
+            4656,
+            3504,
+            4652,
+            5872
+          ],
+          "reference": [
+            657
+          ]
+        },
+        {
+          "id": "ragas-038",
+          "question": "How dose the central goverment help Waaree Energies?",
+          "retrieved": [
+            8005,
+            8675,
+            9623,
+            8554,
+            9308,
+            8070,
+            8767,
+            8475
+          ],
+          "reference": [
+            7969,
+            8719,
+            8996
+          ]
+        },
+        {
+          "id": "ragas-039",
+          "question": "How audit done for Adani Green Energy Limited?",
+          "retrieved": [
+            2105,
+            4166,
+            6289,
+            5498,
+            3192,
+            1467,
+            2104,
+            1889
+          ],
+          "reference": [
+            6327
+          ]
+        },
+        {
+          "id": "ragas-040",
+          "question": "what is regulaton 33 in financlal reports?",
+          "retrieved": [],
+          "reference": [
+            6329
+          ]
+        },
+        {
+          "id": "cur-09",
+          "question": "What was Waaree Energies' order book at the end of FY24?",
+          "retrieved": [
+            9302,
+            9253,
+            9538,
+            9314,
+            9573,
+            9039,
+            9123,
+            9631
+          ],
+          "reference": [
+            8733,
+            8761,
+            8820
+          ]
+        }
+      ],
+      "specific_only": {
+        "n": 40,
+        "context_precision": 0.235,
+        "context_recall": 0.635,
+        "hit_rate": 0.875,
+        "mrr": 0.649,
+        "avg_parents": 6.2
+      }
+    },
+    "no_filters": {
+      "options": {
+        "rerank": false,
+        "_plan": "no_filters"
+      },
+      "overall": {
+        "n": 53,
+        "context_precision": 0.04,
+        "context_recall": 0.198,
+        "hit_rate": 0.264,
+        "mrr": 0.061,
+        "avg_parents": 7.5
+      },
+      "latency_ms": {
+        "mean": 1845,
+        "p95": 3230
+      },
+      "by_stratum": {
+        "curated:comparative_year": {
+          "n": 1,
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "avg_parents": 8
+        },
+        "curated:comparison": {
+          "n": 2,
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "avg_parents": 8
+        },
+        "curated:metadata": {
+          "n": 2,
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "avg_parents": 8
+        },
+        "curated:narrative": {
+          "n": 3,
+          "context_precision": 0.083,
+          "context_recall": 0.061,
+          "hit_rate": 0.333,
+          "mrr": 0.067,
+          "avg_parents": 8
+        },
+        "curated:ocr_page": {
+          "n": 1,
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "avg_parents": 8
+        },
+        "curated:text_pdf_statement": {
+          "n": 4,
+          "context_precision": 0.031,
+          "context_recall": 0.031,
+          "hit_rate": 0.25,
+          "mrr": 0.031,
+          "avg_parents": 8
+        },
+        "group:curated-specific": {
+          "n": 13,
+          "context_precision": 0.029,
+          "context_recall": 0.024,
+          "hit_rate": 0.154,
+          "mrr": 0.025,
+          "avg_parents": 8
+        },
+        "group:ragas-specific": {
+          "n": 27,
+          "context_precision": 0.051,
+          "context_recall": 0.265,
+          "hit_rate": 0.333,
+          "mrr": 0.088,
+          "avg_parents": 8
+        },
+        "group:ragas-underspecified": {
+          "n": 13,
+          "context_precision": 0.029,
+          "context_recall": 0.231,
+          "hit_rate": 0.231,
+          "mrr": 0.038,
+          "avg_parents": 6.2
+        },
+        "ragas:numeric_table": {
+          "n": 8,
+          "context_precision": 0.047,
+          "context_recall": 0.25,
+          "hit_rate": 0.25,
+          "mrr": 0.067,
+          "avg_parents": 7
+        },
+        "ragas:ocr_page": {
+          "n": 2,
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "avg_parents": 4
+        },
+        "ragas:section": {
+          "n": 18,
+          "context_precision": 0.042,
+          "context_recall": 0.333,
+          "hit_rate": 0.333,
+          "mrr": 0.06,
+          "avg_parents": 7.6
+        },
+        "ragas:statement_table": {
+          "n": 12,
+          "context_precision": 0.052,
+          "context_recall": 0.181,
+          "hit_rate": 0.333,
+          "mrr": 0.106,
+          "avg_parents": 8
+        }
+      },
+      "misses": [
+        {
+          "id": "ragas-002",
+          "question": "What were the total assets of Adani Green Energy Limited as at 31st March, 2018?",
+          "retrieved": [
+            3747,
+            2908,
+            3614,
+            2217,
+            3752,
+            2898,
+            5012,
+            2942
+          ],
+          "reference": [
+            658,
+            782
+          ]
+        },
+        {
+          "id": "ragas-003",
+          "question": "What is the total equaty of ReNew Energy Global PLC as at March 31, 2023?",
+          "retrieved": [
+            1474,
+            3768,
+            2043,
+            3568,
+            6307,
+            6070,
+            7588,
+            8670
+          ],
+          "reference": [
+            7045,
+            7052
+          ]
+        },
+        {
+          "id": "ragas-004",
+          "question": "Can you explane the changes in Property, Plant and Equipment for Adani Green Energy Limited between FY23 and FY24 as per the balance sheet?",
+          "retrieved": [
+            9488,
+            9340,
+            3596,
+            7084,
+            7623,
+            6550,
+            7125,
+            1508
+          ],
+          "reference": [
+            4484
+          ]
+        },
+        {
+          "id": "ragas-005",
+          "question": "What is the balnce of Adani Green Energy Limited's retained earnings as of 31st March 2017?",
+          "retrieved": [
+            9164,
+            9462,
+            8524,
+            7169,
+            7373,
+            8251,
+            7876,
+            6833
+          ],
+          "reference": [
+            265,
+            270,
+            271,
+            323
+          ]
+        },
+        {
+          "id": "ragas-008",
+          "question": "Wat is the total equity and liabilites of Adani Green Energy Limited as at 31st March, 2023?",
+          "retrieved": [
+            8347,
+            8670,
+            8346,
+            8156,
+            8637,
+            6816,
+            3774,
+            7852
+          ],
+          "reference": [
+            3563,
+            4719
+          ]
+        },
+        {
+          "id": "ragas-010",
+          "question": "What Earnings Per Equity Share was for Adani Green Energy Limited in FY20?",
+          "retrieved": [
+            9540,
+            7218,
+            6676,
+            8303,
+            8593,
+            6581,
+            7117,
+            7650
+          ],
+          "reference": [
+            1321
+          ]
+        },
+        {
+          "id": "ragas-011",
+          "question": "What does the term ₹ crore represent in the Consolidated Statement of Cash Flows for Adani Green Energy Limited for the year ended March 31, 2025?",
+          "retrieved": [
+            9340,
+            9341,
+            6683,
+            7230,
+            6689,
+            6524,
+            8411,
+            9343
+          ],
+          "reference": [
+            5950
+          ]
+        },
+        {
+          "id": "ragas-012",
+          "question": "Wat is the value of Right of use assets for Waaree Energies Limited in FY23?",
+          "retrieved": [
+            6556,
+            7091,
+            7628,
+            9071,
+            8429,
+            9370,
+            8148,
+            8138
+          ],
+          "reference": [
+            8403,
+            8469,
+            8615,
+            8627,
+            9336,
+            9410,
+            9563,
+            9579
+          ]
+        },
+        {
+          "id": "ragas-014",
+          "question": "What was the balance of computer software intangible assets on 1st April, 2016?",
+          "retrieved": [],
+          "reference": [
+            291
+          ]
+        },
+        {
+          "id": "ragas-015",
+          "question": "What was the increase or decrease in liability for Waaree Energies Limited as at April 1, 2021 when the discount rate varied by 0.5%?",
+          "retrieved": [
+            6522,
+            7816,
+            6763,
+            7053,
+            7301,
+            7355,
+            7241,
+            5855
+          ],
+          "reference": [
+            8607,
+            9523
+          ]
+        },
+        {
+          "id": "ragas-016",
+          "question": "What are the transactions and balances in USD million between ReNew Energy Global Plc and entities under joint control for the year ending March 31, 2022?",
+          "retrieved": [
+            7286,
+            954,
+            3726,
+            7802,
+            7801,
+            6195,
+            5879,
+            5882
+          ],
+          "reference": [
+            6747
+          ]
+        },
+        {
+          "id": "ragas-017",
+          "question": "How much profit after tax Mundra Solar Energy Limited make in India for FY23?",
+          "retrieved": [
+            7143,
+            6602,
+            8918,
+            6322,
+            1579,
+            457,
+            1137,
+            7586
+          ],
+          "reference": [
+            3768
+          ]
+        },
+        {
+          "id": "ragas-018",
+          "question": "What actuarial assumptions related to mortality rates were used by Adani Green Energy Limited in FY20 and FY19, specifically regarding the Indian Assured Lives Mortality (2006-08)?",
+          "retrieved": [
+            938,
+            369,
+            1601,
+            235,
+            1605,
+            1426,
+            373,
+            239
+          ],
+          "reference": [
+            1422
+          ]
+        },
+        {
+          "id": "ragas-020",
+          "question": "Can you provide a detailed breakdown of ReNew Energy Global Plc's financial performance related to solar power for the fiscal year ended March 31, 2023?",
+          "retrieved": [
+            6392,
+            6912,
+            2314,
+            6907,
+            3216,
+            3214,
+            2256,
+            3205
+          ],
+          "reference": [
+            7291,
+            7807
+          ]
+        },
+        {
+          "id": "ragas-021",
+          "question": "What role does the Federal Reserve Bank of New York play in the currency translation process for ReNew Energy Global PLC's financial statements?",
+          "retrieved": [],
+          "reference": [
+            7457,
+            7459,
+            7461,
+            7473,
+            7475,
+            7599
+          ]
+        },
+        {
+          "id": "ragas-022",
+          "question": "Wher is Adani Green Energy Limited regstered near Mithakhali Six Roads?",
+          "retrieved": [
+            1641,
+            1648,
+            5505,
+            2957,
+            625,
+            409,
+            1283,
+            412
+          ],
+          "reference": [
+            991
+          ]
+        },
+        {
+          "id": "ragas-026",
+          "question": "What significant decision did the Board of Directors make on April 28, 2025?",
+          "retrieved": [
+            7003,
+            7026,
+            7563,
+            7542,
+            6477,
+            7008,
+            6978,
+            6436
+          ],
+          "reference": [
+            6266
+          ]
+        },
+        {
+          "id": "ragas-027",
+          "question": "What role does Ms. Rasila Chimanlal Doshi play in relation to Waaree Energies Limited's borrowings?",
+          "retrieved": [
+            6409,
+            7197,
+            6658,
+            6774,
+            7720,
+            6751,
+            7182,
+            7707
+          ],
+          "reference": [
+            9574
+          ]
+        },
+        {
+          "id": "ragas-028",
+          "question": "What does the FY25 report say about Adani Green Energy Limited's liquidity risk management?",
+          "retrieved": [
+            8359,
+            9282,
+            9597,
+            8647,
+            8920,
+            7424,
+            7927,
+            7826
+          ],
+          "reference": [
+            6130
+          ]
+        },
+        {
+          "id": "ragas-030",
+          "question": "Which 11 Indian states does Adani Green Energy Limited operate in through its renewable energy projects?",
+          "retrieved": [
+            7500,
+            6937,
+            6366,
+            6961,
+            6886,
+            7441,
+            1201,
+            2512
+          ],
+          "reference": [
+            1916
+          ]
+        },
+        {
+          "id": "ragas-031",
+          "question": "wat happend to 300 MW solar project?",
+          "retrieved": [
+            8733,
+            429,
+            1717,
+            2386,
+            435,
+            5417,
+            441,
+            5067
+          ],
+          "reference": [
+            6392
+          ]
+        },
+        {
+          "id": "ragas-032",
+          "question": "What did the auditors conclude about the internal financial controls of Adani Green Energy Limited for FY18?",
+          "retrieved": [
+            3557,
+            805,
+            7494,
+            6945,
+            7028,
+            2769,
+            7566,
+            3375
+          ],
+          "reference": [
+            142
+          ]
+        },
+        {
+          "id": "ragas-033",
+          "question": "What does the term ₹ million represent in Waaree Energies Limited's FY23 financial statements, and how is cash and cash equivalent defined in this context?",
+          "retrieved": [
+            6683,
+            7230,
+            6403,
+            6689,
+            7225,
+            7757,
+            7593,
+            7116
+          ],
+          "reference": [
+            8449
+          ]
+        },
+        {
+          "id": "ragas-034",
+          "question": "What does the term ₹ crore meen in the context of Adani Green Energy Limited's FY22 financial report?",
+          "retrieved": [
+            7594,
+            6906,
+            7061,
+            7230,
+            7054,
+            7176,
+            6674,
+            7049
+          ],
+          "reference": [
+            2314,
+            2375,
+            2400,
+            2404,
+            2515,
+            3084,
+            3215,
+            3975,
+            5205
+          ]
+        },
+        {
+          "id": "ragas-035",
+          "question": "How does the holding company provide security for the rupee term loans taken by Adani Green Energy Limited as of 31st March 2018?",
+          "retrieved": [
+            6409,
+            6751,
+            7290,
+            6774,
+            6658,
+            7720,
+            7197,
+            7182
+          ],
+          "reference": [
+            198
+          ]
+        },
+        {
+          "id": "ragas-038",
+          "question": "How dose the central goverment help Waaree Energies?",
+          "retrieved": [
+            2512,
+            1914,
+            2268,
+            5405,
+            4191,
+            1909,
+            2513,
+            1915
+          ],
+          "reference": [
+            7969,
+            8719,
+            8996
+          ]
+        },
+        {
+          "id": "ragas-039",
+          "question": "How audit done for Adani Green Energy Limited?",
+          "retrieved": [
+            2000,
+            8399,
+            9332,
+            3544,
+            2644,
+            1305,
+            3234,
+            3361
+          ],
+          "reference": [
+            6327
+          ]
+        },
+        {
+          "id": "ragas-040",
+          "question": "what is regulaton 33 in financlal reports?",
+          "retrieved": [],
+          "reference": [
+            6329
+          ]
+        },
+        {
+          "id": "cur-01",
+          "question": "What was Adani Green's consolidated net profit in FY24?",
+          "retrieved": [
+            5018,
+            3565,
+            2772,
+            3840,
+            6322,
+            814,
+            2111,
+            1137
+          ],
+          "reference": [
+            4119,
+            4721
+          ]
+        },
+        {
+          "id": "cur-02",
+          "question": "Compare Adani Green's consolidated cash flow from operating activities in FY23 and FY24.",
+          "retrieved": [
+            6820,
+            7591,
+            6522,
+            820,
+            7053,
+            7857,
+            1483,
+            666
+          ],
+          "reference": [
+            3570,
+            4725
+          ]
+        },
+        {
+          "id": "cur-03",
+          "question": "From the scanned Q4 FY25 results, what was AGEL's total income for the quarter ended 31 March 2025?",
+          "retrieved": [
+            5820,
+            346,
+            6113,
+            4611,
+            513,
+            1579,
+            4119,
+            1137
+          ],
+          "reference": [
+            6305
+          ]
+        },
+        {
+          "id": "cur-04",
+          "question": "What company is the document waree_FY24.pdf about?",
+          "retrieved": [
+            523,
+            3182,
+            2481,
+            1135,
+            3357,
+            2243,
+            5370,
+            1292
+          ],
+          "reference": [
+            8724
+          ]
+        },
+        {
+          "id": "cur-05",
+          "question": "What company is renew_FY23.pdf about?",
+          "retrieved": [
+            523,
+            3182,
+            2481,
+            1135,
+            1292,
+            3357,
+            4342,
+            634
+          ],
+          "reference": [
+            6871
+          ]
+        },
+        {
+          "id": "cur-06",
+          "question": "What was ReNew's total income in FY24?",
+          "retrieved": [
+            5820,
+            346,
+            6113,
+            4611,
+            513,
+            1579,
+            4119,
+            1137
+          ],
+          "reference": [
+            7457,
+            7458,
+            7462,
+            7586
+          ]
+        },
+        {
+          "id": "cur-08",
+          "question": "What was Waaree Energies' consolidated revenue from operations in FY24?",
+          "retrieved": [
+            6540,
+            337,
+            207,
+            7072,
+            7807,
+            4601,
+            6664,
+            8283
+          ],
+          "reference": [
+            8756,
+            8761,
+            9338,
+            9517,
+            9559,
+            9565
+          ]
+        },
+        {
+          "id": "cur-09",
+          "question": "What was Waaree Energies' order book at the end of FY24?",
+          "retrieved": [
+            3596,
+            7934,
+            3851,
+            182,
+            7968,
+            2794,
+            8927,
+            8423
+          ],
+          "reference": [
+            8733,
+            8761,
+            8820
+          ]
+        },
+        {
+          "id": "cur-11",
+          "question": "What was the salary of ReNew's CEO in FY24?",
+          "retrieved": [
+            537,
+            1179,
+            125,
+            1892,
+            4170,
+            4978,
+            4654,
+            5457
+          ],
+          "reference": [
+            7549
+          ]
+        },
+        {
+          "id": "cur-12",
+          "question": "What was Adani Green's consolidated profit or loss in FY17?",
+          "retrieved": [
+            7586,
+            6071,
+            7587,
+            2652,
+            7046,
+            6517,
+            4119,
+            6516
+          ],
+          "reference": [
+            83,
+            85,
+            267,
+            271,
+            323,
+            366
+          ]
+        },
+        {
+          "id": "cur-13",
+          "question": "How did Adani Green's consolidated total income change from FY24 to FY25?",
+          "retrieved": [
+            5820,
+            346,
+            6113,
+            4611,
+            513,
+            1579,
+            4119,
+            1137
+          ],
+          "reference": [
+            5103,
+            5336,
+            5944,
+            6183,
+            6305
+          ]
+        }
+      ],
+      "specific_only": {
+        "n": 40,
+        "context_precision": 0.044,
+        "context_recall": 0.187,
+        "hit_rate": 0.275,
+        "mrr": 0.068,
+        "avg_parents": 8
+      }
+    },
+    "no_rewrite": {
+      "options": {
+        "rerank": false,
+        "_plan": "no_rewrite"
+      },
+      "overall": {
+        "n": 53,
+        "context_precision": 0.116,
+        "context_recall": 0.447,
+        "hit_rate": 0.566,
+        "mrr": 0.323,
+        "avg_parents": 7.5
+      },
+      "latency_ms": {
+        "mean": 1298,
+        "p95": 1982
+      },
+      "by_stratum": {
+        "curated:comparative_year": {
+          "n": 1,
+          "context_precision": 0.125,
+          "context_recall": 0.167,
+          "hit_rate": 1,
+          "mrr": 0.333,
+          "avg_parents": 8
+        },
+        "curated:comparison": {
+          "n": 2,
+          "context_precision": 0.312,
+          "context_recall": 0.8,
+          "hit_rate": 1,
+          "mrr": 0.6,
+          "avg_parents": 8
+        },
+        "curated:metadata": {
+          "n": 2,
+          "context_precision": 0.125,
+          "context_recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "avg_parents": 8
+        },
+        "curated:narrative": {
+          "n": 3,
+          "context_precision": 0.125,
+          "context_recall": 0.394,
+          "hit_rate": 0.667,
+          "mrr": 0.667,
+          "avg_parents": 8
+        },
+        "curated:ocr_page": {
+          "n": 1,
+          "context_precision": 0.125,
+          "context_recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "avg_parents": 8
+        },
+        "curated:text_pdf_statement": {
+          "n": 4,
+          "context_precision": 0.375,
+          "context_recall": 0.625,
+          "hit_rate": 1,
+          "mrr": 0.75,
+          "avg_parents": 8
+        },
+        "group:curated-specific": {
+          "n": 13,
+          "context_precision": 0.231,
+          "context_recall": 0.65,
+          "hit_rate": 0.923,
+          "mrr": 0.733,
+          "avg_parents": 8
+        },
+        "group:ragas-specific": {
+          "n": 27,
+          "context_precision": 0.111,
+          "context_recall": 0.528,
+          "hit_rate": 0.63,
+          "mrr": 0.277,
+          "avg_parents": 7.9
+        },
+        "group:ragas-underspecified": {
+          "n": 13,
+          "context_precision": 0.01,
+          "context_recall": 0.077,
+          "hit_rate": 0.077,
+          "mrr": 0.01,
+          "avg_parents": 6.2
+        },
+        "ragas:numeric_table": {
+          "n": 8,
+          "context_precision": 0.094,
+          "context_recall": 0.562,
+          "hit_rate": 0.625,
+          "mrr": 0.339,
+          "avg_parents": 7
+        },
+        "ragas:ocr_page": {
+          "n": 2,
+          "context_precision": 0.0,
+          "context_recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "avg_parents": 4
+        },
+        "ragas:section": {
+          "n": 18,
+          "context_precision": 0.035,
+          "context_recall": 0.278,
+          "hit_rate": 0.278,
+          "mrr": 0.107,
+          "avg_parents": 7.4
+        },
+        "ragas:statement_table": {
+          "n": 12,
+          "context_precision": 0.146,
+          "context_recall": 0.479,
+          "hit_rate": 0.667,
+          "mrr": 0.247,
+          "avg_parents": 8
+        }
+      },
+      "misses": [
+        {
+          "id": "ragas-002",
+          "question": "What were the total assets of Adani Green Energy Limited as at 31st March, 2018?",
+          "retrieved": [
+            143,
+            386,
+            265,
+            286,
+            6307,
+            4719,
+            3377,
+            365
+          ],
+          "reference": [
+            658,
+            782
+          ]
+        },
+        {
+          "id": "ragas-004",
+          "question": "Can you explane the changes in Property, Plant and Equipment for Adani Green Energy Limited between FY23 and FY24 as per the balance sheet?",
+          "retrieved": [
+            1512,
+            5738,
+            4531,
+            1511,
+            3396,
+            3397,
+            1350,
+            2664
+          ],
+          "reference": [
+            4484
+          ]
+        },
+        {
+          "id": "ragas-005",
+          "question": "What is the balnce of Adani Green Energy Limited's retained earnings as of 31st March 2017?",
+          "retrieved": [
+            4833,
+            2043,
+            2156,
+            4588,
+            5795,
+            1326,
+            148,
+            3441
+          ],
+          "reference": [
+            265,
+            270,
+            271,
+            323
+          ]
+        },
+        {
+          "id": "ragas-011",
+          "question": "What does the term ₹ crore represent in the Consolidated Statement of Cash Flows for Adani Green Energy Limited for the year ended March 31, 2025?",
+          "retrieved": [
+            6075,
+            6076,
+            6309,
+            5952,
+            5948,
+            4725,
+            5695,
+            821
+          ],
+          "reference": [
+            5950
+          ]
+        },
+        {
+          "id": "ragas-014",
+          "question": "What was the balance of computer software intangible assets on 1st April, 2016?",
+          "retrieved": [],
+          "reference": [
+            291
+          ]
+        },
+        {
+          "id": "ragas-017",
+          "question": "How much profit after tax Mundra Solar Energy Limited make in India for FY23?",
+          "retrieved": [
+            8379,
+            8043,
+            9558,
+            8678,
+            8611,
+            7502,
+            8612,
+            8284
+          ],
+          "reference": [
+            3768
+          ]
+        },
+        {
+          "id": "ragas-020",
+          "question": "Can you provide a detailed breakdown of ReNew Energy Global Plc's financial performance related to solar power for the fiscal year ended March 31, 2023?",
+          "retrieved": [
+            7229,
+            6803,
+            6907,
+            7462,
+            7220,
+            7467,
+            7224,
+            6392
+          ],
+          "reference": [
+            7291,
+            7807
+          ]
+        },
+        {
+          "id": "ragas-021",
+          "question": "What role does the Federal Reserve Bank of New York play in the currency translation process for ReNew Energy Global PLC's financial statements?",
+          "retrieved": [],
+          "reference": [
+            7457,
+            7459,
+            7461,
+            7473,
+            7475,
+            7599
+          ]
+        },
+        {
+          "id": "ragas-022",
+          "question": "Wher is Adani Green Energy Limited regstered near Mithakhali Six Roads?",
+          "retrieved": [
+            409,
+            108,
+            1160,
+            1644,
+            521,
+            5505,
+            2082,
+            3161
+          ],
+          "reference": [
+            991
+          ]
+        },
+        {
+          "id": "ragas-024",
+          "question": "Could you explain the role of JSA in ensuring workplace safety at Adani Green Energy Limited and how it integrates with other safety guidelines?",
+          "retrieved": [
+            3319,
+            5605,
+            5604,
+            2608,
+            4402,
+            5607,
+            4043,
+            5263
+          ],
+          "reference": [
+            3068
+          ]
+        },
+        {
+          "id": "ragas-026",
+          "question": "What significant decision did the Board of Directors make on April 28, 2025?",
+          "retrieved": [
+            6231,
+            5453,
+            1639,
+            4144,
+            6230,
+            5451,
+            5362,
+            5361
+          ],
+          "reference": [
+            6266
+          ]
+        },
+        {
+          "id": "ragas-027",
+          "question": "What role does Ms. Rasila Chimanlal Doshi play in relation to Waaree Energies Limited's borrowings?",
+          "retrieved": [
+            8623,
+            9256,
+            8619,
+            9250,
+            8324,
+            9569,
+            9575,
+            8330
+          ],
+          "reference": [
+            9574
+          ]
+        },
+        {
+          "id": "ragas-030",
+          "question": "Which 11 Indian states does Adani Green Energy Limited operate in through its renewable energy projects?",
+          "retrieved": [
+            2076,
+            4647,
+            2082,
+            86,
+            2373,
+            2514,
+            1013,
+            515
+          ],
+          "reference": [
+            1916
+          ]
+        },
+        {
+          "id": "ragas-031",
+          "question": "wat happend to 300 MW solar project?",
+          "retrieved": [
+            8005,
+            8004,
+            429,
+            2386,
+            2512,
+            7452,
+            8751,
+            430
+          ],
+          "reference": [
+            6392
+          ]
+        },
+        {
+          "id": "ragas-032",
+          "question": "What did the auditors conclude about the internal financial controls of Adani Green Energy Limited for FY18?",
+          "retrieved": [
+            2769,
+            140,
+            261,
+            256,
+            805,
+            2649,
+            1314,
+            2003
+          ],
+          "reference": [
+            142
+          ]
+        },
+        {
+          "id": "ragas-033",
+          "question": "What does the term ₹ million represent in Waaree Energies Limited's FY23 financial statements, and how is cash and cash equivalent defined in this context?",
+          "retrieved": [
+            9341,
+            8501,
+            8411,
+            9051,
+            9441,
+            9140,
+            8224,
+            8134
+          ],
+          "reference": [
+            8449
+          ]
+        },
+        {
+          "id": "ragas-034",
+          "question": "What does the term ₹ crore meen in the context of Adani Green Energy Limited's FY22 financial report?",
+          "retrieved": [
+            2914,
+            2915,
+            3751,
+            5102,
+            2760
+          ],
+          "reference": [
+            2314,
+            2375,
+            2400,
+            2404,
+            2515,
+            3084,
+            3215,
+            3975,
+            5205
+          ]
+        },
+        {
+          "id": "ragas-035",
+          "question": "How does the holding company provide security for the rupee term loans taken by Adani Green Energy Limited as of 31st March 2018?",
+          "retrieved": [
+            2160,
+            2162,
+            1555,
+            4870,
+            4857,
+            3656,
+            3660,
+            4854
+          ],
+          "reference": [
+            198
+          ]
+        },
+        {
+          "id": "ragas-037",
+          "question": "How Adani Green Energy Limited talks about internal financial controls and their limitations in standalone financial statements?",
+          "retrieved": [
+            3537,
+            1457,
+            6006,
+            2764,
+            4656,
+            3504,
+            4652,
+            5872
+          ],
+          "reference": [
+            657
+          ]
+        },
+        {
+          "id": "ragas-038",
+          "question": "How dose the central goverment help Waaree Energies?",
+          "retrieved": [
+            8005,
+            8675,
+            9623,
+            8554,
+            9308,
+            8070,
+            8475,
+            8383
+          ],
+          "reference": [
+            7969,
+            8719,
+            8996
+          ]
+        },
+        {
+          "id": "ragas-039",
+          "question": "How audit done for Adani Green Energy Limited?",
+          "retrieved": [
+            2105,
+            4166,
+            6289,
+            5498,
+            3192,
+            1467,
+            2104,
+            1889
+          ],
+          "reference": [
+            6327
+          ]
+        },
+        {
+          "id": "ragas-040",
+          "question": "what is regulaton 33 in financlal reports?",
+          "retrieved": [],
+          "reference": [
+            6329
+          ]
+        },
+        {
+          "id": "cur-09",
+          "question": "What was Waaree Energies' order book at the end of FY24?",
+          "retrieved": [
+            9253,
+            8327,
+            9538,
+            9302,
+            7934,
+            9039,
+            9123,
+            9631
+          ],
+          "reference": [
+            8733,
+            8761,
+            8820
+          ]
+        }
+      ],
+      "specific_only": {
+        "n": 40,
+        "context_precision": 0.15,
+        "context_recall": 0.567,
+        "hit_rate": 0.725,
+        "mrr": 0.425,
+        "avg_parents": 7.9
+      }
+    }
+  }
+}

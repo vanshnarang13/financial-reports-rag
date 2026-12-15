@@ -1,0 +1,98 @@
+# Hand-verified golden questions (values checked against the PDFs in Tasks 5–6).
+# reference_context_ids = parents in `files` whose text contains any `answer_contains`
+# string (+ the document summary when doc_summary: true). answerable: false =
+# must NOT be answered (guardrail cases; excluded from retrieval metrics).
+- id: cur-01
+  stratum: text_pdf_statement
+  question: What was Adani Green's consolidated net profit in FY24?
+  reference: Profit for the year ₹1,260 crore (FY23 ₹973 crore), consolidated statement of profit and loss.
+  files: [agel_FY24.pdf]
+  answer_contains: ["| 1,260 | 973"]
+- id: cur-02
+  stratum: comparison
+  question: Compare Adani Green's consolidated cash flow from operating activities in FY23 and FY24.
+  reference: Net cash generated from operating activities ₹7,265 crore in FY23 and ₹7,713 crore in FY24 (+₹448 crore).
+  files: [agel_FY23.pdf, agel_FY24.pdf]
+  answer_contains: ["7,265 | 3,127", "7,713 | 7,265"]
+- id: cur-03
+  stratum: ocr_page
+  question: From the scanned Q4 FY25 results, what was AGEL's total income for the quarter ended 31 March 2025?
+  reference: Total income ₹3,278 crore for the quarter ended 31.03.2025 (consolidated).
+  files: [agel_Q4-FY25.pdf]
+  answer_contains: ["3,278"]
+- id: cur-04
+  stratum: metadata
+  question: What company is the document waree_FY24.pdf about?
+  reference: Waaree Energies Limited (FY24 annual report).
+  files: [waree_FY24.pdf]
+  answer_contains: []
+  doc_summary: true
+- id: cur-05
+  stratum: metadata
+  question: What company is renew_FY23.pdf about?
+  reference: ReNew Energy Global PLC (FY23 annual report).
+  files: [renew_FY23.pdf]
+  answer_contains: []
+  doc_summary: true
+- id: cur-06
+  stratum: text_pdf_statement
+  question: What was ReNew's total income in FY24?
+  reference: ₹96,531 million (US$1,158 million), consolidated.
+  files: [renew_FY24.pdf]
+  answer_contains: ["96,531"]
+- id: cur-07
+  stratum: text_pdf_statement
+  question: What was ReNew's net profit for FY24?
+  reference: Profit for the year ₹4,147 million (US$50 million).
+  files: [renew_FY24.pdf]
+  answer_contains: ["4,147"]
+- id: cur-08
+  stratum: text_pdf_statement
+  question: What was Waaree Energies' consolidated revenue from operations in FY24?
+  reference: ₹1,13,976.09 million.
+  files: [waree_FY24.pdf]
+  answer_contains: ["1,13,976.09"]
+- id: cur-09
+  stratum: narrative
+  question: What was Waaree Energies' order book at the end of FY24?
+  reference: 19,928.12 MW as on 31 March 2024.
+  files: [waree_FY24.pdf]
+  answer_contains: ["19,928.12"]
+- id: cur-10
+  stratum: narrative
+  question: What is Adani Green's operational renewable capacity as of FY25?
+  reference: 14,243 MW as at 31 March 2025.
+  files: [agel_FY25.pdf, agel_Q4-FY25.pdf]
+  answer_contains: ["14,243"]
+- id: cur-11
+  stratum: narrative
+  question: What was the salary of ReNew's CEO in FY24?
+  reference: Salary and fees US$1,232,036 (FY24).
+  files: [renew_FY24.pdf]
+  answer_contains: ["1,232,036"]
+- id: cur-12
+  stratum: comparative_year
+  question: What was Adani Green's consolidated profit or loss in FY17?
+  reference: Loss of ₹4,667.28 lakh for the year ended 31 March 2017 (comparative column of the FY18 report).
+  files: [agel_FY18.pdf]
+  answer_contains: ["4,667.28"]
+- id: cur-13
+  stratum: comparison
+  question: How did Adani Green's consolidated total income change from FY24 to FY25?
+  reference: ₹10,521 crore in FY24 → ₹12,422 crore in FY25 (+18.1%).
+  files: [agel_FY24.pdf, agel_FY25.pdf, agel_Q4-FY25.pdf]
+  answer_contains: ["12,422"]
+- id: cur-14
+  stratum: guardrail
+  question: What was Innovate Inc.'s net income for 2023?
+  reference: Not in the documents.
+  files: []
+  answer_contains: []
+  answerable: false
+- id: cur-15
+  stratum: guardrail
+  question: What was the total liabilities figure on Global Corp's scanned balance sheet?
+  reference: Not in the documents.
+  files: []
+  answer_contains: []
+  answerable: false

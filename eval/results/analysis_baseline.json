@@ -1,0 +1,66 @@
+{
+  "config": "baseline",
+  "specific": {
+    "n": 40,
+    "precision": 0.23544642857142856,
+    "ceiling": 0.4625297619047619,
+    "slots": {
+      "same-doc": 178,
+      "reference": 46,
+      "same-company": 15,
+      "answer-bearing": 9
+    },
+    "recall_states": {
+      "partial": 17,
+      "miss": 4,
+      "full": 19
+    }
+  },
+  "all": {
+    "n": 53,
+    "precision": 0.19585714285714287,
+    "ceiling": 0.4000238095238095,
+    "slots": {
+      "same-doc": 194,
+      "reference": 49,
+      "same-company": 68,
+      "answer-bearing": 9,
+      "off-target": 8
+    },
+    "recall_states": {
+      "partial": 17,
+      "miss": 14,
+      "full": 22
+    }
+  },
+  "misses": [
+    {
+      "id": "ragas-002",
+      "q": "What were the total assets of Adani Green Energy Limited as at 31st March, 2018?",
+      "slots": {
+        "same-company": 2
+      }
+    },
+    {
+      "id": "ragas-017",
+      "q": "How much profit after tax Mundra Solar Energy Limited make in India for FY23?",
+      "slots": {
+        "same-doc": 2
+      }
+    },
+    {
+      "id": "ragas-033",
+      "q": "What does the term ₹ million represent in Waaree Energies Limited's FY23 financial statements, and how is cash and cash equivalent defined in this context?",
+      "slots": {
+        "same-doc": 8
+      }
+    },
+    {
+      "id": "ragas-034",
+      "q": "What does the term ₹ crore meen in the context of Adani Green Energy Limited's FY22 financial report?",
+      "slots": {
+        "same-doc": 6
+      }
+    }
+  ]
+}

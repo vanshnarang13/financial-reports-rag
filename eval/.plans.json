@@ -1,0 +1,980 @@
+{
+ "What were the total assets and total liabilities of Adani Green Energy Limited as at 31st March, 2021?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What were the total assets and total liabilities of Adani Green Energy Limited as at 31st March, 2021?",
+  "subQueries": [
+   {
+    "query": "total assets total liabilities as at 31 March 2021",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY21"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "balance_sheet"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What were the total assets of Adani Green Energy Limited as at 31st March, 2018?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What were the total assets of Adani Green Energy Limited as at 31st March, 2018?",
+  "subQueries": [
+   {
+    "query": "total assets",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY18"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "balance_sheet"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What is the total equaty of ReNew Energy Global PLC as at March 31, 2023?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is the total equity of ReNew Energy Global PLC as at March 31, 2023?",
+  "subQueries": [
+   {
+    "query": "total equity",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "balance_sheet"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "Can you explane the changes in Property, Plant and Equipment for Adani Green Energy Limited between FY23 and FY24 as per the balance sheet?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "Can you explain the changes in Property, Plant and Equipment for Adani Green Energy Limited between FY23 and FY24 as per the balance sheet?",
+  "subQueries": [
+   {
+    "query": "Property, Plant and Equipment changes balance sheet",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY23",
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "balance_sheet"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What is the balnce of Adani Green Energy Limited's retained earnings as of 31st March 2017?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is Adani Green Energy Limited's retained earnings balance as of 31 March 2017?",
+  "subQueries": [
+   {
+    "query": "retained earnings",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY18"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "equity_changes"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "As a financial analyst reviewing Waaree Energies Limited's consolidated cash flow statement, what were the reported amounts for cash and cash equivalents as of March 31, 2024, and how do these figures compare to those from March 31, 2023?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What were Waaree Energies Limited's consolidated cash and cash equivalents as of March 31, 2024, and how do these figures compare to those as of March 31, 2023?",
+  "subQueries": [
+   {
+    "query": "cash and cash equivalents",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY24",
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "cash_flow"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "Can you explain how Adani Green Energy Limited's cash flow activities are reported in ₹ crore for the year ended 31st March 2025, including operating, investing, and financing activities?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How did Adani Green Energy Limited report cash flow activities in ₹ crore for the year ended 31 March 2025, including operating, investing, and financing activities?",
+  "subQueries": [
+   {
+    "query": "cash flow from operating activities cash flow from investing activities cash flow from financing activities ₹ crore",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY25"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "cash_flow"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "Wat is the total equity and liabilites of Adani Green Energy Limited as at 31st March, 2023?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is the total equity and liabilities of Adani Green Energy Limited as at 31st March, 2023?",
+  "subQueries": [
+   {
+    "query": "total equity and liabilities",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "balance_sheet"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "Can you tell me how ReNew Energy Global PLC's equity changed from FY24, like what happen with share capital, reserves and losses and all?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How did ReNew Energy Global PLC's equity change in FY24, including share capital, reserves, and losses?",
+  "subQueries": [
+   {
+    "query": "equity changes share capital reserves losses total equity other equity statement of changes in equity",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "equity_changes"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What Earnings Per Equity Share was for Adani Green Energy Limited in FY20?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was Adani Green Energy Limited's Earnings Per Equity Share in FY20?",
+  "subQueries": [
+   {
+    "query": "earnings per equity share EPS basic diluted",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY20"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What does the term ₹ crore represent in the Consolidated Statement of Cash Flows for Adani Green Energy Limited for the year ended March 31, 2025?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What does the term ₹ crore represent in the Consolidated Statement of Cash Flows for Adani Green Energy Limited for the year ended March 31, 2025?",
+  "subQueries": [
+   {
+    "query": "meaning of ₹ crore in consolidated statement of cash flows",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY25"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "cash_flow"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "Wat is the value of Right of use assets for Waaree Energies Limited in FY23?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is the value of right of use assets for Waaree Energies Limited in FY23?",
+  "subQueries": [
+   {
+    "query": "right of use assets",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "balance_sheet"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "Can you provide detailed information about Adani Trading Services LLP's shareholding in Adani Green Energy Limited as per the FY22 financial statements?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is Adani Trading Services LLP's shareholding in Adani Green Energy Limited as per the FY22 financial statements?",
+  "subQueries": [
+   {
+    "query": "shareholding pattern Adani Trading Services LLP shareholding number of shares percentage of holding",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY22"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What was the balance of computer software intangible assets on 1st April, 2016?": {
+  "intent": "out_of_scope",
+  "standaloneQuestion": "What was the balance of computer software intangible assets on 1st April, 2016?",
+  "subQueries": []
+ },
+ "What was the increase or decrease in liability for Waaree Energies Limited as at April 1, 2021 when the discount rate varied by 0.5%?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was the increase or decrease in liability for Waaree Energies Limited as at April 1, 2021 when the discount rate varied by 0.5%?",
+  "subQueries": [
+   {
+    "query": "liability increase or decrease discount rate varied by 0.5% April 1 2021 sensitivity",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY21"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What are the transactions and balances in USD million between ReNew Energy Global Plc and entities under joint control for the year ending March 31, 2022?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What are the transactions and balances in USD million between ReNew Energy Global PLC and entities under joint control for the year ended March 31, 2022?",
+  "subQueries": [
+   {
+    "query": "transactions and balances with entities under joint control in USD million",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY22"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "How much profit after tax Mundra Solar Energy Limited make in India for FY23?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How much profit after tax did Mundra Solar Energy Limited make in India for FY23?",
+  "subQueries": [
+   {
+    "query": "profit after tax PAT profit for the year",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What actuarial assumptions related to mortality rates were used by Adani Green Energy Limited in FY20 and FY19, specifically regarding the Indian Assured Lives Mortality (2006-08)?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What actuarial assumptions related to mortality rates did Adani Green Energy Limited use in FY20 and FY19, specifically regarding the Indian Assured Lives Mortality (2006-08)?",
+  "subQueries": [
+   {
+    "query": "actuarial assumptions mortality rates Indian Assured Lives Mortality 2006-08",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY20",
+     "FY19"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What is the corprate social responsiblity (CSR) expenditur reported by Waaree Energies Limited for FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is the corporate social responsibility (CSR) expenditure reported by Waaree Energies Limited for FY24?",
+  "subQueries": [
+   {
+    "query": "corporate social responsibility expenditure CSR",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "Can you provide a detailed breakdown of ReNew Energy Global Plc's financial performance related to solar power for the fiscal year ended March 31, 2023?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "Provide a detailed breakdown of ReNew Energy Global PLC's financial performance related to solar power for the fiscal year ended March 31, 2023.",
+  "subQueries": [
+   {
+    "query": "solar power financial performance detailed breakdown segment revenue EBITDA capacity projects annual report",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What role does the Federal Reserve Bank of New York play in the currency translation process for ReNew Energy Global PLC's financial statements?": {
+  "intent": "out_of_scope",
+  "standaloneQuestion": "What role does the Federal Reserve Bank of New York play in the currency translation process for ReNew Energy Global PLC's financial statements?",
+  "subQueries": []
+ },
+ "Wher is Adani Green Energy Limited regstered near Mithakhali Six Roads?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "Where is Adani Green Energy Limited registered near Mithakhali Six Roads?",
+  "subQueries": [
+   {
+    "query": "registered office address near Mithakhali Six Roads",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What was the status of Adani Green Energy Limited's mandatory CSR expenditure during the financial year 2019-20?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was the status of Adani Green Energy Limited's mandatory CSR expenditure during the financial year 2019-20?",
+  "subQueries": [
+   {
+    "query": "mandatory CSR expenditure status",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY20"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "Could you explain the role of JSA in ensuring workplace safety at Adani Green Energy Limited and how it integrates with other safety guidelines?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is the role of JSA in ensuring workplace safety at Adani Green Energy Limited, and how does it integrate with other safety guidelines?",
+  "subQueries": [
+   {
+    "query": "JSA workplace safety safety guidelines integration job safety analysis",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "Did the Chairman of Adani Green Energy Limited receive any remuneration or commission from the company’s subsidiaries during FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "Did the Chairman of Adani Green Energy Limited receive any remuneration or commission from the company's subsidiaries during FY24?",
+  "subQueries": [
+   {
+    "query": "chairman remuneration commission from subsidiaries",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What significant decision did the Board of Directors make on April 28, 2025?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What significant decision did the Board of Directors of Adani Green Energy Limited make on April 28, 2025?",
+  "subQueries": [
+   {
+    "query": "Board of Directors significant decision April 28 2025 resolution approval meeting",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY25"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What role does Ms. Rasila Chimanlal Doshi play in relation to Waaree Energies Limited's borrowings?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What role does Ms. Rasila Chimanlal Doshi play in relation to Waaree Energies Limited's borrowings?",
+  "subQueries": [
+   {
+    "query": "Ms. Rasila Chimanlal Doshi borrowings role guarantee pledge security charge relation to borrowings",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What does the FY25 report say about Adani Green Energy Limited's liquidity risk management?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What does Adani Green Energy Limited's FY25 report say about liquidity risk management?",
+  "subQueries": [
+   {
+    "query": "liquidity risk management",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY25"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "How Sustainalytics ESG Risk Rating affect the vesting percentage for ReNew Energy's FY23 share options?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How did Sustainalytics ESG Risk Rating affect the vesting percentage for ReNew Energy Global PLC's FY23 share options?",
+  "subQueries": [
+   {
+    "query": "Sustainalytics ESG Risk Rating vesting percentage share options",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "Which 11 Indian states does Adani Green Energy Limited operate in through its renewable energy projects?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "Which 11 Indian states does Adani Green Energy Limited operate in through its renewable energy projects?",
+  "subQueries": [
+   {
+    "query": "states operated in through renewable energy projects",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "wat happend to 300 MW solar project?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What happened to the 300 MW solar project of the relevant listed company?",
+  "subQueries": [
+   {
+    "query": "300 MW solar project status, project update, commissioning, operational date, delays, progress",
+    "companies": null,
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What did the auditors conclude about the internal financial controls of Adani Green Energy Limited for FY18?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What did the auditors conclude about the internal financial controls of Adani Green Energy Limited for FY18?",
+  "subQueries": [
+   {
+    "query": "auditors' opinion internal financial controls over financial reporting",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY18"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What does the term ₹ million represent in Waaree Energies Limited's FY23 financial statements, and how is cash and cash equivalent defined in this context?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "In Waaree Energies Limited's FY23 financial statements, what does the term ₹ million represent, and how is cash and cash equivalent defined in this context?",
+  "subQueries": [
+   {
+    "query": "₹ million meaning presentation currency cash and cash equivalents definition",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What does the term ₹ crore meen in the context of Adani Green Energy Limited's FY22 financial report?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What does the term ₹ crore mean in the context of Adani Green Energy Limited's FY22 financial report?",
+  "subQueries": [
+   {
+    "query": "₹ crore meaning units in financial statements",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY22"
+    ],
+    "fileName": "agel_FY22.pdf",
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "How does the holding company provide security for the rupee term loans taken by Adani Green Energy Limited as of 31st March 2018?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How does the holding company provide security for the rupee term loans taken by Adani Green Energy Limited as of 31 March 2018?",
+  "subQueries": [
+   {
+    "query": "holding company security rupee term loans pledged shares lien guarantee security for rupee term loans",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY18"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What is the role of Risk Managment in Adani Green Energy Limited's corporate governance?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What is the role of Risk Managment in Adani Green Energy Limited's corporate governance?",
+  "subQueries": [
+   {
+    "query": "risk management corporate governance role",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "How Adani Green Energy Limited talks about internal financial controls and their limitations in standalone financial statements?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How does Adani Green Energy Limited talk about internal financial controls and their limitations in its standalone financial statements?",
+  "subQueries": [
+   {
+    "query": "internal financial controls limitations standalone financial statements",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "How dose the central goverment help Waaree Energies?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How does the central government help Waaree Energies Limited?",
+  "subQueries": [
+   {
+    "query": "central government support incentives subsidies policies benefits help",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "How audit done for Adani Green Energy Limited?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How was the audit done for Adani Green Energy Limited?",
+  "subQueries": [
+   {
+    "query": "auditor audit independent auditors statutory audit internal audit audit report key audit matters",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": null,
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "what is regulaton 33 in financlal reports?": {
+  "intent": "out_of_scope",
+  "standaloneQuestion": "What is regulation 33 in financial reports?",
+  "subQueries": []
+ },
+ "What was Adani Green's consolidated net profit in FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was Adani Green's consolidated net profit in FY24?",
+  "subQueries": [
+   {
+    "query": "consolidated net profit profit for the year PAT",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "Compare Adani Green's consolidated cash flow from operating activities in FY23 and FY24.": {
+  "intent": "financial_question",
+  "standaloneQuestion": "Compare Adani Green Energy Limited's consolidated cash flow from operating activities in FY23 and FY24.",
+  "subQueries": [
+   {
+    "query": "cash flow from operating activities",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "cash_flow"
+    ],
+    "consolidated": true
+   },
+   {
+    "query": "cash flow from operating activities",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "cash_flow"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "From the scanned Q4 FY25 results, what was AGEL's total income for the quarter ended 31 March 2025?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was Adani Green Energy Limited's total income for the quarter ended 31 March 2025 in the scanned Q4 FY25 results?",
+  "subQueries": [
+   {
+    "query": "total income",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY25"
+    ],
+    "fileName": "agel_Q4-FY25.pdf",
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "What company is the document waree_FY24.pdf about?": {
+  "intent": "metadata",
+  "standaloneQuestion": "What company is the document waree_FY24.pdf about?",
+  "subQueries": [
+   {
+    "query": "what company is this annual report about",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": "waree_FY24.pdf",
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What company is renew_FY23.pdf about?": {
+  "intent": "metadata",
+  "standaloneQuestion": "What company is renew_FY23.pdf about?",
+  "subQueries": [
+   {
+    "query": "What company is this annual report about?",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY23"
+    ],
+    "fileName": "renew_FY23.pdf",
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What was ReNew's total income in FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was ReNew's total income in FY24?",
+  "subQueries": [
+   {
+    "query": "total income",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What was ReNew's net profit for FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was ReNew's net profit for FY24?",
+  "subQueries": [
+   {
+    "query": "net profit profit for the year PAT",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": null
+   }
+  ]
+ },
+ "What was Waaree Energies' consolidated revenue from operations in FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was Waaree Energies' consolidated revenue from operations in FY24?",
+  "subQueries": [
+   {
+    "query": "revenue from operations",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "What was Waaree Energies' order book at the end of FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was Waaree Energies' order book at the end of FY24?",
+  "subQueries": [
+   {
+    "query": "order book",
+    "companies": [
+     "waree"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What is Adani Green's operational renewable capacity as of FY25?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was Adani Green Energy Limited's operational renewable capacity as of FY25?",
+  "subQueries": [
+   {
+    "query": "operational renewable capacity",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY25"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What was the salary of ReNew's CEO in FY24?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was the salary of ReNew's CEO in FY24?",
+  "subQueries": [
+   {
+    "query": "CEO remuneration salary key managerial personnel",
+    "companies": [
+     "renew"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": null,
+    "consolidated": null
+   }
+  ]
+ },
+ "What was Adani Green's consolidated profit or loss in FY17?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "What was Adani Green Energy Limited's consolidated profit or loss in FY17?",
+  "subQueries": [
+   {
+    "query": "profit or loss profit loss net profit net loss profit for the year loss for the year",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY18"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "How did Adani Green's consolidated total income change from FY24 to FY25?": {
+  "intent": "financial_question",
+  "standaloneQuestion": "How did Adani Green's consolidated total income change from FY24 to FY25?",
+  "subQueries": [
+   {
+    "query": "total income",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY24"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": true
+   },
+   {
+    "query": "total income",
+    "companies": [
+     "agel"
+    ],
+    "fiscalYears": [
+     "FY25"
+    ],
+    "fileName": null,
+    "statementTypes": [
+     "income_statement"
+    ],
+    "consolidated": true
+   }
+  ]
+ },
+ "What was Innovate Inc.'s net income for 2023?": {
+  "intent": "out_of_scope",
+  "standaloneQuestion": "What was Innovate Inc.'s net income for 2023?",
+  "subQueries": []
+ },
+ "What was the total liabilities figure on Global Corp's scanned balance sheet?": {
+  "intent": "out_of_scope",
+  "standaloneQuestion": "What was the total liabilities figure on Global Corp's scanned balance sheet?",
+  "subQueries": []
+ }
+}

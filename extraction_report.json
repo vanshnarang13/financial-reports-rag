@@ -1,0 +1,760 @@
+[
+  {
+    "file": "agel_FY18.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY18",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 168,
+    "page_kinds": {
+      "text": 143,
+      "mixed": 14,
+      "scanned": 7,
+      "blank": 4
+    },
+    "needs_ocr_pages": [
+      14,
+      17,
+      18,
+      21,
+      22,
+      25,
+      167
+    ],
+    "mixed_image_pages": 14,
+    "headings": 812,
+    "tables": 172,
+    "multi_page_tables": 9,
+    "statement_tables": {
+      "stand:balance_sheet": 1,
+      "stand:income_statement": 1,
+      "stand:equity_changes": 3,
+      "stand:cash_flow": 3,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 1,
+      "cons:equity_changes": 3,
+      "cons:cash_flow": 3
+    },
+    "units": {
+      "₹ lakh": 90,
+      "₹ crore": 26
+    },
+    "parts": {
+      "Standalone Financial Statements": 63,
+      "Consolidated Financial Statements": 52,
+      "Directors' Report": 21,
+      "Notice of AGM": 14,
+      "Independent Auditor's Report": 9,
+      "Corporate Governance Report": 4
+    },
+    "chars": 411575,
+    "seconds": 77.5,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 2293 times..."
+    ]
+  },
+  {
+    "file": "agel_FY19.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY19",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 248,
+    "page_kinds": {
+      "scanned": 2,
+      "mixed": 15,
+      "text": 229,
+      "blank": 2
+    },
+    "needs_ocr_pages": [
+      1,
+      20
+    ],
+    "mixed_image_pages": 15,
+    "headings": 1033,
+    "tables": 223,
+    "multi_page_tables": 12,
+    "statement_tables": {
+      "stand:balance_sheet": 2,
+      "stand:income_statement": 1,
+      "stand:equity_changes": 3,
+      "stand:cash_flow": 2,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 1,
+      "cons:equity_changes": 2,
+      "cons:cash_flow": 4
+    },
+    "units": {
+      "₹ lakh": 122,
+      "₹ crore": 29
+    },
+    "parts": {
+      "Standalone Financial Statements": 90,
+      "Consolidated Financial Statements": 68,
+      "Corporate Governance Report": 24,
+      "Directors' Report": 19,
+      "Business Responsibility and Sustainability Report": 10,
+      "Management Discussion and Analysis": 9,
+      "Notice of AGM": 9,
+      "Independent Auditor's Report": 5
+    },
+    "chars": 609408,
+    "seconds": 122.4,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 1188 times..."
+    ]
+  },
+  {
+    "file": "agel_FY20.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY20",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 141,
+    "page_kinds": {
+      "text": 127,
+      "mixed": 14
+    },
+    "needs_ocr_pages": [],
+    "mixed_image_pages": 14,
+    "headings": 1308,
+    "tables": 238,
+    "multi_page_tables": 5,
+    "statement_tables": {
+      "stand:balance_sheet": 1,
+      "stand:income_statement": 1,
+      "stand:equity_changes": 3,
+      "stand:cash_flow": 2,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 1,
+      "cons:equity_changes": 3,
+      "cons:cash_flow": 2
+    },
+    "units": {
+      "₹ lakh": 69,
+      "₹ crore": 2
+    },
+    "parts": {
+      "Consolidated Financial Statements": 34,
+      "Standalone Financial Statements": 28,
+      "Corporate Governance Report": 25,
+      "Directors' Report": 12,
+      "Notice of AGM": 8,
+      "Independent Auditor's Report": 6,
+      "Management Discussion and Analysis": 5,
+      "Business Responsibility and Sustainability Report": 4
+    },
+    "chars": 725914,
+    "seconds": 235.7,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 1334 times..."
+    ]
+  },
+  {
+    "file": "agel_FY21.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY21",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 411,
+    "page_kinds": {
+      "scanned": 10,
+      "text": 379,
+      "mixed": 21,
+      "blank": 1
+    },
+    "needs_ocr_pages": [
+      1,
+      8,
+      11,
+      27,
+      39,
+      44,
+      59,
+      115,
+      121,
+      129
+    ],
+    "mixed_image_pages": 21,
+    "headings": 1143,
+    "tables": 245,
+    "multi_page_tables": 9,
+    "statement_tables": {
+      "stand:balance_sheet": 2,
+      "stand:income_statement": 1,
+      "stand:cash_flow": 2,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 1,
+      "cons:equity_changes": 1,
+      "cons:cash_flow": 1
+    },
+    "units": {
+      "₹ crore": 213,
+      "₹ lakh": 4,
+      "USD million": 1
+    },
+    "parts": {
+      "Standalone Financial Statements": 138,
+      "Consolidated Financial Statements": 95,
+      "Directors' Report": 27,
+      "Notice of AGM": 25,
+      "Corporate Governance Report": 20,
+      "Independent Auditor's Report": 18,
+      "Business Responsibility and Sustainability Report": 8,
+      "Management Discussion and Analysis": 5
+    },
+    "chars": 875197,
+    "seconds": 287.3,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 5444 times..."
+    ]
+  },
+  {
+    "file": "agel_FY22.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY22",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 540,
+    "page_kinds": {
+      "text": 506,
+      "scanned": 18,
+      "mixed": 14,
+      "blank": 2
+    },
+    "needs_ocr_pages": [
+      4,
+      5,
+      8,
+      9,
+      14,
+      17,
+      24,
+      29,
+      34,
+      43,
+      44,
+      45,
+      57,
+      74,
+      75,
+      81,
+      88,
+      89
+    ],
+    "mixed_image_pages": 14,
+    "headings": 1182,
+    "tables": 356,
+    "multi_page_tables": 40,
+    "statement_tables": {
+      "stand:balance_sheet": 2,
+      "stand:income_statement": 1,
+      "stand:cash_flow": 3,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 1,
+      "cons:equity_changes": 1,
+      "cons:cash_flow": 1
+    },
+    "units": {
+      "₹ crore": 188,
+      "₹ million": 11
+    },
+    "parts": {
+      "Consolidated Financial Statements": 157,
+      "Standalone Financial Statements": 129,
+      "Business Responsibility and Sustainability Report": 90,
+      "Corporate Governance Report": 29,
+      "Independent Auditor's Report": 23,
+      "Directors' Report": 21,
+      "Notice of AGM": 10,
+      "Management Discussion and Analysis": 8
+    },
+    "chars": 1111759,
+    "seconds": 408.9,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 6691 times..."
+    ]
+  },
+  {
+    "file": "agel_FY23.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY23",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 607,
+    "page_kinds": {
+      "text": 555,
+      "scanned": 24,
+      "mixed": 27,
+      "blank": 1
+    },
+    "needs_ocr_pages": [
+      4,
+      5,
+      10,
+      12,
+      13,
+      18,
+      19,
+      29,
+      30,
+      31,
+      42,
+      43,
+      50,
+      51,
+      68,
+      69,
+      70,
+      79,
+      87,
+      94,
+      95,
+      98,
+      111,
+      125
+    ],
+    "mixed_image_pages": 27,
+    "headings": 1605,
+    "tables": 436,
+    "multi_page_tables": 44,
+    "statement_tables": {
+      "stand:balance_sheet": 1,
+      "stand:income_statement": 1,
+      "stand:equity_changes": 1,
+      "stand:cash_flow": 3,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 1,
+      "cons:equity_changes": 2,
+      "cons:cash_flow": 3
+    },
+    "units": {
+      "₹ crore": 199,
+      "₹ million": 3
+    },
+    "parts": {
+      "Standalone Financial Statements": 206,
+      "Consolidated Financial Statements": 187,
+      "Business Responsibility and Sustainability Report": 83,
+      "Directors' Report": 40,
+      "Independent Auditor's Report": 27,
+      "Notice of AGM": 19,
+      "Management Discussion and Analysis": 11,
+      "Corporate Governance Report": 8
+    },
+    "chars": 1275516,
+    "seconds": 459.5,
+    "errors": [
+      "mupdf warnings: premature end of data in flate filter\n... repeated 30 times...\nFT_Get_Advance(ZMGVEJ+MinionPro-Regular,3): invalid glyph index\npremature end of data in flate filter\n... repeated 50 tim"
+    ]
+  },
+  {
+    "file": "agel_FY24.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY24",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 602,
+    "page_kinds": {
+      "text": 536,
+      "scanned": 9,
+      "mixed": 56,
+      "blank": 1
+    },
+    "needs_ocr_pages": [
+      2,
+      3,
+      18,
+      19,
+      26,
+      28,
+      58,
+      59,
+      88
+    ],
+    "mixed_image_pages": 56,
+    "headings": 4050,
+    "tables": 359,
+    "multi_page_tables": 35,
+    "statement_tables": {
+      "stand:balance_sheet": 1,
+      "stand:income_statement": 1,
+      "stand:equity_changes": 1,
+      "stand:cash_flow": 3,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 1,
+      "cons:cash_flow": 3
+    },
+    "units": {
+      "₹ crore": 300,
+      "₹ lakh": 1
+    },
+    "parts": {
+      "Consolidated Financial Statements": 190,
+      "Standalone Financial Statements": 143,
+      "Corporate Governance Report": 117,
+      "Business Responsibility and Sustainability Report": 52,
+      "Management Discussion and Analysis": 21,
+      "Directors' Report": 15,
+      "Notice of AGM": 7,
+      "Independent Auditor's Report": 5
+    },
+    "chars": 1323214,
+    "seconds": 435.3,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 318 times..."
+    ]
+  },
+  {
+    "file": "agel_FY25.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY25",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 584,
+    "page_kinds": {
+      "text": 547,
+      "mixed": 33,
+      "scanned": 3,
+      "blank": 1
+    },
+    "needs_ocr_pages": [
+      14,
+      22,
+      29
+    ],
+    "mixed_image_pages": 33,
+    "headings": 4516,
+    "tables": 397,
+    "multi_page_tables": 29,
+    "statement_tables": {
+      "stand:balance_sheet": 1,
+      "stand:income_statement": 1,
+      "stand:equity_changes": 1,
+      "cons:balance_sheet": 2,
+      "cons:income_statement": 3,
+      "cons:cash_flow": 6
+    },
+    "units": {
+      "₹ crore": 337,
+      "₹ lakh": 1
+    },
+    "parts": {
+      "Consolidated Financial Statements": 216,
+      "Standalone Financial Statements": 133,
+      "Corporate Governance Report": 91,
+      "Business Responsibility and Sustainability Report": 24,
+      "Notice of AGM": 17,
+      "Directors' Report": 15,
+      "Management Discussion and Analysis": 10,
+      "Independent Auditor's Report": 5
+    },
+    "chars": 1528436,
+    "seconds": 478.0,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 20 times...\nconvert gray to alpha for image mask\n... repeated 5 times...\nActualText with no position. Text "
+    ]
+  },
+  {
+    "file": "agel_Q4-FY25.pdf",
+    "company": "Adani Green Energy Limited",
+    "fiscal_year": "FY25",
+    "period": "Q4",
+    "doc_kind": "quarterly_results",
+    "pages": 50,
+    "page_kinds": {
+      "text": 15,
+      "scanned": 35
+    },
+    "needs_ocr_pages": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "mixed_image_pages": 0,
+    "headings": 135,
+    "tables": 8,
+    "multi_page_tables": 0,
+    "statement_tables": {},
+    "units": {
+      "₹ crore": 8
+    },
+    "parts": {
+      "Financial Results": 30,
+      "Independent Auditor's Report": 19
+    },
+    "chars": 22741,
+    "seconds": 20.6,
+    "errors": [
+      "mupdf warnings: FT_Get_Advance(HiddenHorzOCR,126): invalid glyph index\nFT_Get_Advance(HiddenHorzOCR,32): invalid glyph index\nFT_Get_Advance(HiddenHorzOCR,126): invalid glyph index\nFT_Get_Advance(Hidde"
+    ]
+  },
+  {
+    "file": "renew_FY22.pdf",
+    "company": "ReNew Energy Global PLC",
+    "fiscal_year": "FY22",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 238,
+    "page_kinds": {
+      "scanned": 3,
+      "text": 234,
+      "mixed": 1
+    },
+    "needs_ocr_pages": [
+      1,
+      2,
+      238
+    ],
+    "mixed_image_pages": 1,
+    "headings": 645,
+    "tables": 181,
+    "multi_page_tables": 13,
+    "statement_tables": {
+      "cons:income_statement": 7,
+      "cons:balance_sheet": 6,
+      "cons:equity_changes": 4,
+      "cons:cash_flow": 7
+    },
+    "units": {
+      "INR/USD million": 125,
+      "₹ million": 40,
+      "USD million": 22
+    },
+    "parts": {
+      "Consolidated Financial Statements": 193,
+      "Standalone Financial Statements": 19,
+      "Independent Auditor's Report": 17,
+      "Corporate Governance Report": 5,
+      "Directors' Report": 2
+    },
+    "chars": 702810,
+    "seconds": 86.4,
+    "errors": [
+      "mupdf warnings: syntax error: cannot find ExtGState resource 'R11'\nencountered syntax errors; page may not be correct\nsyntax error: cannot find ExtGState resource 'R11'\nencountered syntax errors; page"
+    ]
+  },
+  {
+    "file": "renew_FY23.pdf",
+    "company": "ReNew Energy Global PLC",
+    "fiscal_year": "FY23",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 245,
+    "page_kinds": {
+      "scanned": 1,
+      "text": 243,
+      "mixed": 1
+    },
+    "needs_ocr_pages": [
+      1
+    ],
+    "mixed_image_pages": 1,
+    "headings": 574,
+    "tables": 187,
+    "multi_page_tables": 10,
+    "statement_tables": {
+      "?:income_statement": 1,
+      "cons:balance_sheet": 3,
+      "cons:income_statement": 5,
+      "cons:equity_changes": 4,
+      "cons:cash_flow": 5
+    },
+    "units": {
+      "INR/USD million": 127,
+      "₹ million": 36,
+      "USD million": 29
+    },
+    "parts": {
+      "Consolidated Financial Statements": 193,
+      "Standalone Financial Statements": 25,
+      "Corporate Governance Report": 12,
+      "Independent Auditor's Report": 11,
+      "Directors' Report": 3
+    },
+    "chars": 712428,
+    "seconds": 214.8,
+    "errors": [
+      "mupdf warnings: premature end of data in flate filter\n... repeated 2 times...\nFT_Get_Advance(CHLBAP+Symbol,3): invalid glyph index\n... repeated 81 times...\nFT_Get_Advance(CHLNAI+UniversalStd-NewswithC"
+    ]
+  },
+  {
+    "file": "renew_FY24.pdf",
+    "company": "ReNew Energy Global PLC",
+    "fiscal_year": "FY24",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 244,
+    "page_kinds": {
+      "scanned": 1,
+      "blank": 2,
+      "text": 241
+    },
+    "needs_ocr_pages": [
+      1
+    ],
+    "mixed_image_pages": 0,
+    "headings": 524,
+    "tables": 172,
+    "multi_page_tables": 9,
+    "statement_tables": {
+      "cons:income_statement": 6,
+      "cons:balance_sheet": 4,
+      "cons:equity_changes": 3,
+      "cons:cash_flow": 6
+    },
+    "units": {
+      "INR/USD million": 110,
+      "₹ million": 48,
+      "USD million": 30
+    },
+    "parts": {
+      "Consolidated Financial Statements": 173,
+      "Standalone Financial Statements": 26,
+      "Corporate Governance Report": 23,
+      "Independent Auditor's Report": 17,
+      "Directors' Report": 2
+    },
+    "chars": 724317,
+    "seconds": 183.0,
+    "errors": [
+      "mupdf warnings: FT_Get_Advance(KZGIZV+Symbol,3): invalid glyph index\n... repeated 150 times...\nFT_Get_Advance(OBUDFO+UniversalStd-NewswithCom,3): invalid glyph index\n... repeated 10 times...\nFT_Get_Ad"
+    ]
+  },
+  {
+    "file": "waree_FY23.pdf",
+    "company": "Waaree Energies Limited",
+    "fiscal_year": "FY23",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 292,
+    "page_kinds": {
+      "scanned": 6,
+      "mixed": 17,
+      "text": 267,
+      "blank": 2
+    },
+    "needs_ocr_pages": [
+      1,
+      4,
+      16,
+      20,
+      22,
+      24
+    ],
+    "mixed_image_pages": 17,
+    "headings": 1290,
+    "tables": 357,
+    "multi_page_tables": 19,
+    "statement_tables": {
+      "stand:balance_sheet": 2,
+      "stand:income_statement": 4,
+      "stand:equity_changes": 4,
+      "stand:cash_flow": 4,
+      "cons:balance_sheet": 2,
+      "cons:income_statement": 4,
+      "cons:equity_changes": 1,
+      "cons:cash_flow": 3
+    },
+    "units": {
+      "₹ million": 187
+    },
+    "parts": {
+      "Consolidated Financial Statements": 105,
+      "Standalone Financial Statements": 90,
+      "Corporate Governance Report": 18,
+      "Notice of AGM": 17,
+      "Management Discussion and Analysis": 12,
+      "Directors' Report": 5,
+      "Independent Auditor's Report": 4
+    },
+    "chars": 699736,
+    "seconds": 262.2,
+    "errors": [
+      "mupdf warnings: premature end of data in flate filter\n... repeated 2 times...\nActualText with no position. Text may be lost or mispositioned.\n... repeated 1633 times..."
+    ]
+  },
+  {
+    "file": "waree_FY24.pdf",
+    "company": "Waaree Energies Limited",
+    "fiscal_year": "FY24",
+    "period": "FY",
+    "doc_kind": "annual_report",
+    "pages": 348,
+    "page_kinds": {
+      "scanned": 4,
+      "mixed": 52,
+      "text": 289,
+      "blank": 3
+    },
+    "needs_ocr_pages": [
+      1,
+      10,
+      14,
+      20
+    ],
+    "mixed_image_pages": 52,
+    "headings": 1678,
+    "tables": 353,
+    "multi_page_tables": 0,
+    "statement_tables": {
+      "stand:income_statement": 5,
+      "stand:balance_sheet": 1,
+      "stand:cash_flow": 3,
+      "stand:equity_changes": 3,
+      "cons:balance_sheet": 1,
+      "cons:income_statement": 3,
+      "cons:cash_flow": 5
+    },
+    "units": {
+      "₹ million": 182
+    },
+    "parts": {
+      "Consolidated Financial Statements": 100,
+      "Standalone Financial Statements": 85,
+      "Business Responsibility and Sustainability Report": 83,
+      "Directors' Report": 27,
+      "Corporate Governance Report": 13,
+      "Notice of AGM": 13,
+      "Management Discussion and Analysis": 11,
+      "Independent Auditor's Report": 11
+    },
+    "chars": 726526,
+    "seconds": 275.4,
+    "errors": [
+      "mupdf warnings: ActualText with no position. Text may be lost or mispositioned.\n... repeated 6 times...\npremature end of data in flate filter\n... repeated 24 times...\nActualText with no position. Text"
+    ]
+  }
+]

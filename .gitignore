@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.*
+!.env.example
+web/.env*.local
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# pipeline outputs / caches
+.cache/
+ingestion_report.json
+
+# node / next
+web/node_modules/
+web/.next/
+web/.vercel/
+
+# os
+.DS_Store
+
+# data and local-only material (not published)
+Assessment_Data/
+Docs/
+samples/
+scripts/make_samples.py
+.claude/settings.local.json
+web/next-env.d.ts
+*.log

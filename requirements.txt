@@ -1,0 +1,21 @@
+# --- Ingestion pipeline (local, Python 3.12) ---
+pymupdf>=1.24          # PDF text, layout blocks, find_tables(), page rendering
+pillow>=10.0           # image handling / resizing before OCR
+pytesseract>=0.3.10    # Tesseract fallback OCR (needs `brew install tesseract`)
+openai>=1.50           # embeddings, GPT descriptions, vision OCR
+tiktoken>=0.7          # token counting for chunk sizing
+psycopg[binary]>=3.2   # Postgres (Supabase) bulk writes
+pgvector>=0.3          # pgvector adapter for psycopg
+supabase>=2.6          # Storage uploads (page renders / image crops)
+pydantic>=2.7          # typed models between pipeline stages
+tenacity>=8.3          # retry/backoff for API calls
+python-dotenv>=1.0     # load .env
+tqdm>=4.66             # progress bars
+rich>=13.7             # readable logs / reports
+pyyaml>=6.0            # eval question set
+httpx>=0.27            # eval runner -> /api/chat
+# evaluation (eval/)
+ragas==0.4.4
+langchain-openai
+rapidfuzz
+nest_asyncio
