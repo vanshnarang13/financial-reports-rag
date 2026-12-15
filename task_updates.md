@@ -522,3 +522,14 @@ cp .env.example .env   # fill in keys
 .venv/bin/uvicorn app.main:app --port 8000
 cd web && npm install && npm run dev   # http://localhost:3000, NEXT_PUBLIC_API_URL=http://localhost:8000 in web/.env.local
 ```
+
+---
+
+## Task 7c: README ✅
+| File | Role |
+|---|---|
+| `README.md` | Live URLs, answers to the 4 sample questions (literal question refused, plus a real-data equivalent with sources, all from the live deployment), architecture, strategies (per-page classification, OCR choice, table handling, parent-child chunking, metadata, retrieval, grounding, guardrails, memory), evaluation results, challenges and decisions, local setup, Render + Vercel deployment, repo layout, limitations, AI usage declaration |
+
+- Sample answers taken from the live API on 2026-12-16: AGEL FY24 net income ₹1,260 crore (agel_FY24 p.417); Q4 FY25 scanned balance sheet total liabilities ₹88,825 crore (agel_Q4-FY25 p.22, OCR); operating cash flow FY23 vs FY24 ₹7,265 to ₹7,713 crore (agel_FY23 p.410, agel_FY24 p.420); waree_FY24.pdf is about Waaree Energies (p.1). The four literal questions were refused.
+- First live call after idle took 56 s (Render free-tier cold start), so the README warns about it.
+- Written in plain wording, without em dashes, arrows or heavy bold, at the user's request.
