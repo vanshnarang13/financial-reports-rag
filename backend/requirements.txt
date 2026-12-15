@@ -1,0 +1,10 @@
+# Python query backend (FastAPI). Separate from the ingestion requirements:
+# guardrails-ai pins openai<2, while ingestion/RAGAS use openai 3.x.
+fastapi>=0.115
+uvicorn[standard]>=0.32
+openai>=1.109,<2        # Responses API (router structured output, streamed answers), embeddings, moderation
+httpx>=0.27             # Supabase REST (PostgREST) + Cohere
+pydantic>=2.7
+python-dotenv>=1.0
+guardrails-ai==0.6.8    # input/output guard framework (custom validators, no Hub models)
+pytest>=8

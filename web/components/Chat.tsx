@@ -1,7 +1,7 @@
 "use client";
 /**
  * Chat screen: message list, progress line, example questions and composer.
- * Uses the AI SDK's useChat with the /api/chat streaming endpoint.
+ * Uses the AI SDK's useChat with the Python backend's /api/chat streaming endpoint.
  */
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport } from "ai";
@@ -29,12 +29,15 @@ function friendlyError(e: Error): string {
   return "Something went wrong. Please try again.";
 }
 
+/** Python (FastAPI) backend. Set at build time; locally http://localhost:8000. */
+const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");
+
 export function Chat() {
   const [input, setInput] = useState("");
   const [stage, setStage] = useState<string | null>(null);
   const bottomRef = useRef<HTMLDivElement>(null);
   const { messages, sendMessage, status, stop, error, clearError, setMessages } = useChat<ChatUIMessage>({
-    transport: new DefaultChatTransport({ api: "/api/chat" }),
+    transport: new DefaultChatTransport({ api: `${API_URL}/api/chat` }),
     onData: (part) => {
       if (part.type === "data-status") setStage(part.data.stage);
     },

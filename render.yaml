@@ -1,0 +1,34 @@
+# Render Blueprint: the Python (FastAPI) query backend.
+# Render → New → Blueprint → pick this repo. Secrets marked `sync: false` are
+# entered in the dashboard on first deploy (never committed).
+# The Next.js UI is deployed separately on Vercel (root directory: web).
+services:
+  - type: web
+    name: financial-reports-rag-api
+    runtime: python
+    rootDir: backend
+    region: singapore          # closest Render region to the Supabase project (ap-south-1, Mumbai)
+    plan: free                 # free instances sleep after ~15 min idle; first request then takes ~1 min
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY      # publishable key only, never the service-role key
+        sync: false
+      - key: ALLOWED_ORIGINS        # the Vercel URL of the UI, e.g. https://<project>.vercel.app
+        sync: false
+      - key: OPENAI_EMBED_MODEL
+        value: text-embedding-3-small
+      - key: OPENAI_CHAT_MODEL
+        value: gpt-5.4-mini
+      - key: OPENAI_ROUTER_MODEL
+        value: gpt-5.4-mini
+      - key: OPENAI_REASONING_EFFORT
+        value: none
+      # ENABLE_EVAL_API must NOT be set here (evaluation endpoint is local only).

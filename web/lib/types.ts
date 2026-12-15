@@ -1,4 +1,4 @@
-/** Shared types for the query side (router → retrieval → context → answer). */
+/** Types of the data streamed by the Python backend (backend/app); must match its JSON. */
 import type { UIMessage } from "ai";
 
 export type StatementType = "balance_sheet" | "income_statement" | "cash_flow" | "equity_changes";

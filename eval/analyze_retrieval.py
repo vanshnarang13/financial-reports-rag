@@ -17,7 +17,7 @@ Recall side:
             figure; one is enough to answer)
   miss    : no reference retrieved (a real retrieval failure)
 
-Usage: python eval/analyze_retrieval.py [--config baseline] [--endpoint http://localhost:3000]
+Usage: python eval/analyze_retrieval.py [--config baseline] [--endpoint http://localhost:8000]
 """
 from __future__ import annotations
 
@@ -40,7 +40,7 @@ FIG = re.compile(r"\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|\d+\.\d+")
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="baseline", choices=list(CONFIGS))
-    ap.add_argument("--endpoint", default="http://localhost:3000")
+    ap.add_argument("--endpoint", default="http://localhost:8000")
     ap.add_argument("--pause", type=float, default=0.0)
     a = ap.parse_args()
 

@@ -16,7 +16,7 @@ Metrics
 Guardrail rows (answerable: false) are scored on routing: out_of_scope or no sub-queries = pass.
 
 Usage:
-  python eval/run_retrieval_eval.py --configs baseline cohere [--limit 10] [--endpoint http://localhost:3000]
+  python eval/run_retrieval_eval.py --configs baseline cohere [--limit 10] [--endpoint http://localhost:8000]
 """
 from __future__ import annotations
 
@@ -78,7 +78,7 @@ def call(client: httpx.Client, endpoint: str, body: dict, need_rerank: bool) -> 
     for attempt in range(6):
         r = client.post(f"{endpoint}/api/eval/retrieve", json=body, timeout=90)
         if r.status_code == 404:
-            sys.exit("Eval API disabled: set ENABLE_EVAL_API=1 in web/.env.local and restart the dev server.")
+            sys.exit("Eval API disabled: set ENABLE_EVAL_API=1 in backend/.env and restart the backend.")
         r.raise_for_status()
         d = r.json()
         if not need_rerank or d["reranked"] or len(d["evidence"]) <= 1 or d["candidates"] <= 1:
@@ -109,7 +109,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--configs", nargs="+", default=["baseline", "cohere"], choices=list(CONFIGS))
     ap.add_argument("--golden", default=str(ROOT / "golden.jsonl"))
-    ap.add_argument("--endpoint", default="http://localhost:3000")
+    ap.add_argument("--endpoint", default="http://localhost:8000")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--pause", type=float, default=0.0, help="seconds between calls (free-tier rate limits)")
     a = ap.parse_args()

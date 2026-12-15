@@ -1,6 +1,6 @@
-// Usage: node eval/ask.mjs "question" ["follow-up" ...]   (ENDPOINT env, default http://localhost:3005/api/chat)
+// Usage: node eval/ask.mjs "question" ["follow-up" ...]   (ENDPOINT env, default http://localhost:8000/api/chat)
 // Sends each question in turn (keeping history), prints answer, plan, cited sources and latency.
-const endpoint = process.env.ENDPOINT ?? "http://localhost:3005/api/chat";
+const endpoint = process.env.ENDPOINT ?? "http://localhost:8000/api/chat";
 const messages = [];
 for (const q of process.argv.slice(2)) {
   messages.push({ id: crypto.randomUUID(), role: "user", parts: [{ type: "text", text: q }] });

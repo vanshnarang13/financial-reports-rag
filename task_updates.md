@@ -461,3 +461,64 @@ Plan reference: `implementation_plan.md`.
 - RAGAS generation: one run of 48 parents / 40 questions with gpt-4.1-mini (~250 calls, < $1); one earlier run was lost to a crash (fixed by caching).
 - Evaluation runs: plans routed once and cached, so each configuration costs only 53 short query embeddings; Cohere calls on the free trial key.
 - Not run (pending user approval, costs GPT tokens): end-to-end answer tests on the new defaults; LLM-judged RAGAS metrics (faithfulness, answer correctness).
+
+---
+
+## Task 7b: Query backend moved from TypeScript to Python (FastAPI) + Guardrails AI ✅
+User asked for the retrieval backend in Python, hosted on Render/Railway, with guardrails implemented with the Guardrails AI library; the TypeScript backend is deleted once the Python one matches it.
+
+### Files created (`backend/`)
+| File | Role |
+|---|---|
+| `backend/app/main.py` | FastAPI app: `POST /api/chat` (guarded RAG pipeline, streamed), `POST /api/eval/retrieve` (local eval only, `ENABLE_EVAL_API=1`), `GET /health`, CORS limited to `ALLOWED_ORIGINS` |
+| `backend/app/config.py` | Settings from env (`backend/.env` locally); disables OpenTelemetry before Guardrails is imported |
+| `backend/app/models.py` | `SubQuery`, `QueryPlan` (pydantic, also the router's structured-output schema), `CorpusDoc`, `Evidence`, `RetrievalResult` |
+| `backend/app/supabase.py` | Supabase REST (PostgREST) client with the publishable key: `rpc()` for `hybrid_search`, `select()` for documents/parents |
+| `backend/app/llm.py` | Shared `AsyncOpenAI` client; gpt-5 reasoning-effort option |
+| `backend/app/stream.py` | Server-sent events in the AI SDK UI message stream protocol (same bytes the chat UI read from the TS route) |
+| `backend/app/rag/corpus.py` | Document catalogue (10 min cache) + prompt listing |
+| `backend/app/rag/router.py` | Router via OpenAI Responses API structured output + `sanitize_plan` (corpus validation, FY+1 mapping, consolidated only with statements) |
+| `backend/app/rag/retrieve.py` | Embeddings, `hybrid_search` with the filter-relaxing fallback (≥ 4 parents), parent grouping, diversity cap, optional Cohere rerank, context budget; `RetrieveOptions` with the eval-chosen defaults |
+| `backend/app/rag/rerank.py` | Cohere rerank-v3.5 (only when `RERANK=1`) |
+| `backend/app/rag/context.py` | `[S#]` context, citations, snippets |
+| `backend/app/rag/generate.py` | Grounded system prompt, streamed answer (Responses API) |
+| `backend/app/guard/validators.py` | **Guardrails AI** custom validators: `financial-rag/prompt-injection`, `financial-rag/openai-moderation`, `financial-rag/valid-citations`, `financial-rag/grounded-numbers` |
+| `backend/app/guard/__init__.py` | Guards: injection (before any model call), moderation (parallel with routing), output grounding (on the finished answer) |
+| `backend/app/guard/numbers.py` | Figure/citation checking logic used by the output validators |
+| `backend/app/guard/ratelimit.py` | Per-IP sliding-window rate limit (12/min) |
+| `backend/tests/test_guards.py` | 8 tests: number parsing, grounded vs hallucinated figures (16,598 / S9), uncited answers, dates/years ignored, injection, telemetry off |
+| `backend/requirements.txt`, `backend/.python-version`, `backend/.env.example` | Own dependency set (Guardrails AI pins `openai<2`; ingestion/RAGAS use openai 3.x, so the backend has its own venv) |
+| `render.yaml` | Render Blueprint (region Singapore, nearest to the Mumbai Supabase project; health check `/health`; secrets entered in the dashboard) |
+
+### Files changed / deleted
+- Deleted: `web/app/api/` (chat + eval routes), `web/lib/rag/`, `web/lib/guard/`, `web/lib/env.ts`, `web/lib/supabase.ts`, `web/vercel.json`; npm packages `@ai-sdk/openai`, `@supabase/supabase-js`, `server-only`, `zod`.
+- `web/components/Chat.tsx`: posts to `${NEXT_PUBLIC_API_URL}/api/chat`. `web/.env.example` now only has `NEXT_PUBLIC_API_URL`. The web app is now a static page; it holds no secrets.
+- `web/lib/types.ts`: kept as the UI's types for the streamed JSON.
+- `eval/ask.mjs`, `eval/run_retrieval_eval.py`, `eval/analyze_retrieval.py`: default endpoint `http://localhost:8000`.
+
+### Verification
+| Check | Result |
+|---|---|
+| Retrieval parity, 50 golden questions, same cached plans, default options | **50/50 identical ranked source lists** (TS vs Python) |
+| Cohere rerank path (comparison question, 2 sub-queries) | identical |
+| Retrieval latency (eval endpoint) | Python mean 0.75 s / p95 1.1 s vs TS 1.9 s / 5.2 s |
+| End-to-end chat (net profit, scanned Q4 OCR, FY23 vs FY24 comparison, metadata, follow-up memory, unknown company, injection) | same figures and pages as the TS backend; 0 unverified figures; refusals correct |
+| Guard unit tests | 8/8 pass |
+| Frontend | `tsc`, `eslint`, `next build` clean; CORS allows the UI origin, rejects others |
+| Memory | ~142 MB after import (fits 512 MB free instances) |
+
+### Challenges and fixes
+- **Guardrails AI telemetry:** by default it exports OpenTelemetry traces to its own AWS endpoint (seen as failed exports in the sandbox). `Guard()` reloads `~/.guardrailsrc`, overriding an in-code switch. Fix: `OTEL_SDK_DISABLED=true` before import + `guard.configure(allow_metrics_collection=False)`; a test asserts telemetry stays off and the server log shows no export attempts.
+- **Guardrails Hub validators** (toxicity, jailbreak models) need a Hub token and PyTorch models, too heavy for a free 512 MB instance. Our checks are custom Guardrails validators instead; Hub validators can be added with `Guard().use(...)` later.
+- **Unbounded Guard history:** a `Guard` keeps every call (including the user's text) in memory. Fix: a fresh Guard per request; per-call results are returned through the request's own `metadata` dict (no shared state between concurrent requests).
+- **Dependency conflict:** guardrails-ai 0.6.8 requires `openai<2`; ingestion and RAGAS use openai 3.x. Fix: separate `backend/.venv` and `backend/requirements.txt`.
+- **JS vs Python parity details:** `\w`/`\b` made ASCII (`re.ASCII`) like JavaScript; `Math.round` (half up) instead of Python's banker's `round`; stable sorts kept where the TS relied on them.
+- **Stale `.next` types** referenced the deleted API routes; cleared the build cache.
+
+### Run locally
+```
+cd backend && python -m venv .venv && .venv/bin/pip install -r requirements.txt
+cp .env.example .env   # fill in keys
+.venv/bin/uvicorn app.main:app --port 8000
+cd web && npm install && npm run dev   # http://localhost:3000, NEXT_PUBLIC_API_URL=http://localhost:8000 in web/.env.local
+```

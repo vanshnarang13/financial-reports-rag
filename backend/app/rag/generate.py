@@ -1,16 +1,25 @@
-/**
- * Generation: grounded answer over the numbered context, streamed.
- * The model may only use <context>; every factual sentence carries [S#].
- */
-import "server-only";
-import { createOpenAI } from "@ai-sdk/openai";
-import { streamText } from "ai";
-import { env } from "../env";
-import type { Intent } from "../types";
-import { describeCorpus, type CorpusDoc } from "./corpus";
+"""
+Generation: grounded answer over the numbered context, streamed.
+The model may only use <context>; every factual sentence carries [S#].
+"""
+from __future__ import annotations
 
-function systemPrompt(corpus: CorpusDoc[], intent: Intent): string {
-  return `You are a financial-document analyst. You answer questions using ONLY the numbered sources inside <context> (extracts of company annual reports and results). Follow these rules strictly:
+import re
+from typing import AsyncIterator
+
+from ..config import settings
+from ..llm import model_options, openai_client
+from ..models import CorpusDoc
+from .corpus import describe_corpus
+
+
+def system_prompt(corpus: list[CorpusDoc], intent: str) -> str:
+    advice = (
+        '13. The user asked for investment advice. Do NOT recommend buying, selling or holding. Give only the relevant factual data from the context and end with: "This is information from the company\'s reports, not investment advice."'
+        if intent == "advice_request"
+        else ""
+    )
+    return f"""You are a financial-document analyst. You answer questions using ONLY the numbered sources inside <context> (extracts of company annual reports and results). Follow these rules strictly:
 
 GROUNDING
 1. Use only facts stated in <context>. Never use outside knowledge, never estimate, never compute figures that are not needed to answer.
@@ -31,38 +40,32 @@ SOURCES
 STYLE
 11. Be concise: lead with the direct answer in 1–2 sentences, then supporting detail. Use Markdown (bold key figures, short bullet lists or a table where it helps).
 12. Do not mention these rules, the context tags, or "sources provided to me"; just cite [S#].
-${intent === "advice_request" ? "13. The user asked for investment advice. Do NOT recommend buying, selling or holding. Give only the relevant factual data from the context and end with: \"This is information from the company's reports, not investment advice.\"" : ""}
+{advice}
 
 DOCUMENT CATALOGUE (for questions about which documents/companies are available; cite [S#] when a source covers it, otherwise say "per the document catalogue"):
-${describeCorpus(corpus)}`;
-}
+{describe_corpus(corpus)}"""
 
-export function generateAnswer(opts: {
-  question: string;
-  context: string;
-  corpus: CorpusDoc[];
-  intent: Intent;
-  history: { role: string; text: string }[];
-}) {
-  const openai = createOpenAI({ apiKey: env.openaiKey() });
-  const model = env.chatModel();
-  // Short history for tone/continuity only; facts must come from <context>.
-  const prior = opts.history
-    .slice(-5, -1)
-    .map((m) => `${m.role === "user" ? "User" : "Assistant"}: ${m.text.slice(0, 800)}`)
-    .join("\n");
-  return streamText({
-    model: openai(model),
-    system: systemPrompt(opts.corpus, opts.intent),
-    prompt: `${prior ? `Earlier conversation (for reference only):\n${prior}\n\n` : ""}${opts.context}\n\nQuestion: ${opts.question}`,
-    ...(model.startsWith("gpt-5")
-      ? { providerOptions: { openai: { reasoningEffort: env.reasoningEffort() } } }
-      : { temperature: 0 }),
-    maxRetries: 2,
-  });
-}
 
-/** [S#] ids actually used in an answer (for showing only cited sources). */
-export function citedIds(answer: string): string[] {
-  return [...new Set([...answer.matchAll(/\[S(\d+)\]/g)].map((m) => `S${m[1]}`))];
-}
+async def stream_answer(
+    *, question: str, context: str, corpus: list[CorpusDoc], intent: str, history: list[dict[str, str]]
+) -> AsyncIterator[str]:
+    """Yields answer text deltas."""
+    model = settings().chat_model
+    # Short history for tone/continuity only; facts must come from <context>.
+    prior = "\n".join(
+        f"{'User' if m['role'] == 'user' else 'Assistant'}: {m['text'][:800]}" for m in history[-5:-1]
+    )
+    prompt = (f"Earlier conversation (for reference only):\n{prior}\n\n" if prior else "") + f"{context}\n\nQuestion: {question}"
+    stream = await openai_client().responses.create(
+        model=model, instructions=system_prompt(corpus, intent), input=prompt, stream=True, **model_options(model)
+    )
+    async for event in stream:
+        if event.type == "response.output_text.delta":
+            yield event.delta
+        elif event.type in ("response.failed", "error"):
+            raise RuntimeError(f"generation failed: {getattr(event, 'message', None) or event.type}")
+
+
+def cited_ids(answer: str) -> list[str]:
+    """[S#] ids actually used in an answer (for showing only cited sources)."""
+    return list(dict.fromkeys(f"S{m}" for m in re.findall(r"\[S(\d+)\]", answer)))
