@@ -6,7 +6,7 @@ Ask questions about 14 financial reports (about 4,700 pages: text PDFs, scanned 
 |---|---|
 | **Live chatbot (Vercel)** | **https://financial-reports-rag.vercel.app** |
 | **Demo video (Loom)** | https://www.loom.com/share/2ab3543e3e4b4a5bbefcd36a0d5a4d32 |
-| Query API (FastAPI on Render) | https://financial-reports-rag-api.onrender.com (`/health`) |
+| Source code | https://github.com/vanshnarang13/financial-reports-rag |
 
 > **First request after idle:** the API runs on Render's free tier, which sleeps after about 15 minutes of inactivity. The first question after a quiet period can take about a minute while it wakes. Later questions take 5-8 s. Opening `/health` first wakes it up.
 
